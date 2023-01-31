@@ -1,1 +1,1 @@
-Welcome to the Admin wiki!
+Welcome to the Admin wiki! This wiki will contain everything you need to use the technology developed at the CARSS center and to develop your own derivative protocols, as well as guides for testing protocols and fixtures. Hardware design files, software, firmware, and technical reports can be found in the associated github repositories.
