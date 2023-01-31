@@ -1,0 +1,1 @@
+Circuit designs and explanations for the implantable pulse generator (IPG)
