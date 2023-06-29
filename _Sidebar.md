@@ -5,7 +5,7 @@
   * [PCBA](https://github.com/CARSSCenter/Admin/wiki/PCBA)
   * [Leads](https://github.com/CARSSCenter/Admin/wiki/Leads)
   * [Helical Cuff](https://github.com/CARSSCenter/Admin/wiki/Helical-Cuff)
-  * [Sensing Leads](https://github.com/CARSSCenter/Admin/wiki/Sensing-leads)
+  * [Sensors](https://github.com/CARSSCenter/Admin/wiki/Sensors)
 * [Firmware](https://github.com/CARSSCenter/Admin/wiki/Firmware)
 * [Software](https://github.com/CARSSCenter/Admin/wiki/Software)
 * [Testing and Quality Systems](https://github.com/CARSSCenter/Admin/wiki/Testing-and-Quality-Systems)
