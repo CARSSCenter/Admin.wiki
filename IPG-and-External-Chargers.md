@@ -1,4 +1,4 @@
-## Implantable Pulse Generator and External Charger Documents
+## [Implantable Pulse Generator and External Charger Documents](https://github.com/CARSSCenter/Device/tree/0e981f34990840e766f7336f9855b409c8f970de/IPG%20and%20Charger)
 
 ### Mechanical Design Documents
 * Mechanical Component Specifications
