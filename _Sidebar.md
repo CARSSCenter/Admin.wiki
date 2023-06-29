@@ -4,7 +4,7 @@
   * [IPG and External Chargers](https://github.com/CARSSCenter/Admin/wiki/IPG-and-External-Chargers)
   * [PCBA](https://github.com/CARSSCenter/Admin/wiki/PCBA)
   * [Leads](https://github.com/CARSSCenter/Admin/wiki/Leads)
-  * [Stimulation Leads](https://github.com/CARSSCenter/Admin/wiki/Stimulation-and-electrical-recording-leads)
+  * [Helical Cuff](https://github.com/CARSSCenter/Admin/wiki/Helical-Cuff)
   * [Sensing Leads](https://github.com/CARSSCenter/Admin/wiki/Sensing-leads)
 * [Firmware](https://github.com/CARSSCenter/Admin/wiki/Firmware)
 * [Software](https://github.com/CARSSCenter/Admin/wiki/Software)
