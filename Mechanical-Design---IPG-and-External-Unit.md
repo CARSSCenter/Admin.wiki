@@ -1,1 +1,0 @@
-Mechanical design documents and considerations for the IPG and external communication unit
