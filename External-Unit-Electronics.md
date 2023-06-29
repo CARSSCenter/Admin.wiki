@@ -1,1 +1,0 @@
-Circuit design details and explanations for the external charging and communication unit
