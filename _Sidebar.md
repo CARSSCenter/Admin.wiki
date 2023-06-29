@@ -1,7 +1,7 @@
 * [Home](https://github.com/CARSSCenter/Admin/wiki)
 * [CARSS Website](https://sites.usc.edu/carss/)
 * [Hardware](https://github.com/CARSSCenter/Admin/wiki/Hardware)
-  * [IPG Electronics](https://github.com/CARSSCenter/Admin/wiki/IPG-Electronics)
+  * [IPG and External Chargers](https://github.com/CARSSCenter/Admin/wiki/IPG-and-External-Chargers)
   * [External Unit Electronics](https://github.com/CARSSCenter/Admin/wiki/External-Unit-Electronics)
   * [Mechanical Design](https://github.com/CARSSCenter/Admin/wiki/Mechanical-Design---IPG-and-External-Unit)
   * [Stimulation Leads](https://github.com/CARSSCenter/Admin/wiki/Stimulation-and-electrical-recording-leads)
