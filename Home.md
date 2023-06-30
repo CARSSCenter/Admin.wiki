@@ -3,8 +3,6 @@ Welcome to the [Center for Autonomic Nerve Recording and Stimulation Systems](ht
 ### Introduction to CARSS
 CARSS is part of National Institute of Health (NIH) Human Open Research Neural Engineering Technologies (HORNET) initiative for open-architecture, open-source implantable neuromodulation system. We are a collaborative team from the University of Southern California (USC, Los Angeles, CA), Medipace Inc. (Pasadena, CA), and Med-Ally LLC (Goose Creek, SC) seeking to make implantable devices targeting the peripheral nervous system accessible and affordable through sustainable open-source efforts.
 
-### License
-
 # Disclaimer
 The information included in this presentation is preliminary and subject to revision upon completion of the program.  No representation or warranty, express or implied, is provided in relation to the accuracy, correctness, completeness, or reliability of the information, opinions, or conclusions expressed herein. 
 The materials, whether print or video, including any design files or training documents (the “Materials”) of the HORNET Center for Autonomic Nerve Recording and Stimulation Systems (CARSS) research project, are experimental in nature and should be used with prudence and appropriate caution.  Use of the Materials is permitted for educational purposes only.  Any use is voluntary and at your own risk.  
