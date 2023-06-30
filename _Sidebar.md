@@ -9,5 +9,6 @@
 * [Firmware](https://github.com/CARSSCenter/Admin/wiki/Firmware)
 * [Software](https://github.com/CARSSCenter/Admin/wiki/Software)
 * [Testing and Quality Systems](https://github.com/CARSSCenter/Admin/wiki/Testing-and-Quality-Systems)
+* [Device Development Software](https://github.com/CARSSCenter/Admin/wiki/Device-Development-Software)
 * [Project Plan](https://github.com/CARSSCenter/Admin/wiki/Project-Plan)
 * [Education and Training](https://github.com/CARSSCenter/Admin/wiki/Education-and-Training)
