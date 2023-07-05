@@ -4,7 +4,7 @@
 # [IPG PCBA Overview](https://github.com/CARSSCenter/Device/tree/0e981f34990840e766f7336f9855b409c8f970de/IPG%20and%20Charger/IPG%20PCBA)
 This details the Printed Circuit Board contained inside the Implantable Pulse Generator (IPG). This PCB was designed for CARSS by Medipace Inc. (https://www.medipaceinc.com/). Editable source files, generated using Altium, can be found in the Source Files folder.
 
-# Design
+# Schematic Design
 The purpose of this PCBA is to regulate power, communication, neuromodulation, and biomarker sensing. Individual sections of the PCB are explained below.
 
 ## Power Regulation and Transmission
@@ -68,18 +68,17 @@ Sensing ECG or EEG signal is achieved using a second mux to attach one of the el
 BLE communication uses a secondary dedicated NRF52810 MCU (U91) which communicates with the main MCU through a UART interface. The NRF chip outputs to a 50 Ohm controlled impedance trace which should be connected to an antenna built in to the enclosure.
 ![Schematic BLE](https://github.com/CARSSCenter/Device/assets/124087207/818ca3ba-6066-4681-904f-89de49034737)
 
+## Neurotransmitter and pH sensing
+Circuitry for neurotransmitter and pH sensing is still under development
+
+## Physical Sensor Front End
+Circuitry for temperature and strain sensing is still under development
 
 # Status and updates
 ## 29 June 2023
 The first revision of the PCBA has been taped out and assembled; testing is expected to be finished by the end of 2023.
 ![Test Board rev1](https://github.com/CARSSCenter/Device/assets/124087207/5d264da4-7320-4ac3-8b8e-37be243782f6)
-* PCBA Drawing
-* PCBA BOM  
-* PCBA Schematic
-* PCBA Layout
 
-### [Charger PCBA](https://github.com/CARSSCenter/Device/tree/0e981f34990840e766f7336f9855b409c8f970de/IPG%20and%20Charger/Charger%20PCBA)
-* PCBA Drawing
-* PCBA BOM
-* PCBA Schematic
-* PCBA Layout
+# Charger PCBA
+
+The PCBA for the external charger is still under development. Source files will be available here: [Charger PCBA](https://github.com/CARSSCenter/Device/tree/0e981f34990840e766f7336f9855b409c8f970de/IPG%20and%20Charger/Charger%20PCBA)
