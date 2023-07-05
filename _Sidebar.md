@@ -4,7 +4,7 @@
   * [IPG and External Chargers](https://github.com/CARSSCenter/Admin/wiki/IPG-and-External-Chargers)
   * [PCBA](https://github.com/CARSSCenter/Admin/wiki/PCBA)
   * [Leads](https://github.com/CARSSCenter/Admin/wiki/Leads)
-  * [Parylene C Cuff](https://github.com/CARSSCenter/Admin/wiki/Helical-Cuff)
+  * [Branch Nerve Cuff](https://github.com/CARSSCenter/Admin/wiki/Helical-Cuff)
     * [Fabrication Protocol](https://github.com/CARSSCenter/Admin/wiki/Fabrication-Protocol)
     * [Thermoforming and Packaging](https://github.com/CARSSCenter/Admin/wiki/Thermoforming,-Assembly,-and-Inspection-Protocol)
   * [Sensors](https://github.com/CARSSCenter/Admin/wiki/Sensors)
