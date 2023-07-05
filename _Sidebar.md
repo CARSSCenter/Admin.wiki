@@ -6,6 +6,7 @@
   * [Leads](https://github.com/CARSSCenter/Admin/wiki/Leads)
   * [Parylene C Cuff](https://github.com/CARSSCenter/Admin/wiki/Helical-Cuff)
     * [Fabrication Protocol](https://github.com/CARSSCenter/Admin/wiki/Fabrication-Protocol)
+    * [Thermoforming and Packaging](https://github.com/CARSSCenter/Admin/wiki/Thermoforming,-Assembly,-and-Inspection-Protocol)
   * [Sensors](https://github.com/CARSSCenter/Admin/wiki/Sensors)
 * [Firmware](https://github.com/CARSSCenter/Admin/wiki/Firmware)
 * [Software](https://github.com/CARSSCenter/Admin/wiki/Software)
