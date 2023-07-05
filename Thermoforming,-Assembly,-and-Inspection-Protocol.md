@@ -14,6 +14,7 @@ c.	Metal cracks
 d.	Metal delamination
 3.	If any defects are found in functional device areas, the device should not be used
 Note: defects such as Parylene cracks only in the tabs or metal cracks only in the label which do not impact the electrodes, traces, or bondpads are ok
+
 2.2	SHORTING AND IMPEDANCE CHECK
 Equipment: 	LCR Meter
  		Stereoscope
