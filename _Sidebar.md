@@ -9,6 +9,7 @@
     * [Thermoforming and Packaging](https://github.com/CARSSCenter/Admin/wiki/Thermoforming,-Assembly,-and-Inspection-Protocol)
   * [Sensors](https://github.com/CARSSCenter/Admin/wiki/Sensors)
     * [Capacitive Strain Sensors - Testing and Encapsulation](https://github.com/CARSSCenter/Admin/wiki/Capacitive-Strain-Sensors:-specifications,-encapsulation,-and-performance-on-the-benchtop)
+    * [Temperature sensor fabrication protocol] (https://github.com/CARSSCenter/Admin/wiki/Temperature-Sensor-Fabrication-Protocol)
 * [Firmware](https://github.com/CARSSCenter/Admin/wiki/Firmware)
 * [Software](https://github.com/CARSSCenter/Admin/wiki/Software)
 * [Testing and Quality Systems](https://github.com/CARSSCenter/Admin/wiki/Testing-and-Quality-Systems)
