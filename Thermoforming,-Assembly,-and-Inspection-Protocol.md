@@ -1,28 +1,39 @@
 ## Post-Fabrication Inspection
-2.1	VISUAL INSPECTION
-Equipment: 
-Stereoscope
-Microscope with at least 10x magnification
+### 2.1	VISUAL INSPECTION
+
+Equipment: Stereoscope, Microscope with at least 10x magnification
 
 1.	Using the stereoscope, inspect the device for any large mechanical failures, such as:
-  a.	Folded Parylene
-  b.	Torn Parylene
-  c.	Metal delamination
-  d.	Incorrect thermoformed shape
+
+      a.	Folded Parylene
+
+      b.	Torn Parylene
+
+      c.	Metal delamination
+
+      d.	Incorrect thermoformed shape
+
 2.	Using 5x and 10x magnification (or higher), inspect the device for microscopic mechanical failures, such as:
-a.	Parylene cracks
-b.	Torn Parylene
-c.	Metal cracks
-d.	Metal delamination
+
+      a.	Parylene cracks
+
+      b.	Torn Parylene
+
+      c.	Metal cracks
+
+      d.	Metal delamination
+
 3.	If any defects are found in functional device areas, the device should not be used
+
 Note: defects such as Parylene cracks only in the tabs or metal cracks only in the label which do not impact the electrodes, traces, or bondpads are ok
 
-2.2	SHORTING AND IMPEDANCE CHECK
-Equipment: 	LCR Meter
- 		Stereoscope
-Materials: 	Platinum wire electrode 
- 		Small wire or probe (2)
- 		PBS
+
+### 2.2	SHORTING AND IMPEDANCE CHECK
+
+Equipment: 	LCR Meter, Stereoscope
+
+Materials: 	Platinum wire electrode, Small wire or probe (2), PBS
+
 1.	Set the LCR meter to measure impedance using a 10 kHz, 20 mV signal
 2.	Place the mounted device under a stereoscope with the bondpads in view
 3.	Using two small wires or probes, probe the two bondpads to check for electrical shorting between the two electrodes
@@ -34,12 +45,13 @@ a.	If impedance magnitude is greater than 100 kΩ or impedance phase is less tha
 7.	Remove all probes and wires, gently rinse the device with DI water, and allow to air dry
 
 ## Thermoforming Protocol
-3.1	FIXTURE
-Materials: 	Mandrel of desired size*
- 		Oven safe tray
- 		Teflon film (0.001”/25 µm thick or thinner)
- 		Kapton tape (0.0025”/64 µm thick or thinner)
- 		Glass slides
+### 3.1	FIXTURE
+Materials: 	Mandrel of desired size*,
+ 		Oven safe tray,
+ 		Teflon film (0.001”/25 µm thick or thinner),
+ 		Kapton tape (0.0025”/64 µm thick or thinner),
+ 		Glass slides,
+
 *  2 inch long dispensing tips are recommended for easier handling
 * Mandrel size is selected using the desired inner diameter of the cuff (0.5 or 0.7 mm), the thickness of the Teflon film, and the thickness of the Kapton tape:
 Mandrel diameter = cuff diameter - 4 x Teflon thickness - 1 x Kapton thickness
@@ -56,7 +68,8 @@ c.	Tape one of the 2 cm sides of the Teflon film along the length of the mandrel
 6.	While holding the Teflon film tight, roll the mandrel towards you, rolling the Parylene electrodes underneath the Teflon film around the mandrel
 7.	Continue rolling until the entire Parylene electrode is covered, maintaining tension on the Teflon film and watching to ensure the Parylene does not fold or kink
 8.	Roll the remainder of the Teflon film around the mandrel and hold in place using two small pieces of Kapton tape
-3.2	BAKE
+
+### 3.2	BAKE
 Equipment: 	Vacuum oven with N¬2
 1.	Place a stack of 4 glass slides on an oven safe tray and cover with a piece of Teflon film
 Note: Glass slides are used to lift the mandrel above the surface of the tray so that the mandrel can sit flat on the surface and the plastic end of the dispensing tip does not lift it up – if a different mandrel without a bulky end piece or with a larger end piece is used, fewer or more slides can be used
@@ -69,8 +82,9 @@ Note: This step is used to ensure the tape does not fail and allow the device to
 6.	Repeat step 5 twice (three total N2 purges)
 7.	Bake wafers (under vacuum) for 12 hours at 100 °C
 8.	Remove tray from oven and unstack glass slides
-3.3	REMOVE FROM FIXTURE
-Materials: 	1” x 3” Teflon sheet (thick enough to remain rigid, 1/16” recommended)
+
+### 3.3	REMOVE FROM FIXTURE
+Materials: 	1” x 3” Teflon sheet (thick enough to remain rigid, 1/16” recommended),
  		Kapton tape
 1.	While holding the Teflon film in place, remove the tape holding it down
 2.	Slowly unroll the film from the mandrel, holding it tight as you unroll
@@ -80,42 +94,44 @@ Materials: 	1” x 3” Teflon sheet (thick enough to remain rigid, 1/16” reco
 6.	Tape the bondpad end flat on the Teflon sheet (exposed metal side up) using the bondpad tabs
 
 ## Post-Thermoforming Inspection
-4.1	VISUAL INSPECTION
-Equipment: 	Stereoscope
+### 4.1	VISUAL INSPECTION
+Equipment: 	Stereoscope,
  		Microscope with at least 10x magnification
-4.	Using the stereoscope, inspect the device for any large mechanical failures, such as:
-a.	Folded Parylene
-b.	Torn Parylene
-c.	Metal delamination
-d.	Incorrect thermoformed shape
-5.	Using 5x and 10x magnification (or higher), inspect the device for microscopic mechanical failures, such as:
-a.	Parylene cracks
-b.	Torn Parylene
-c.	Metal cracks
-d.	Metal delamination
-6.	If any defects are found in functional device areas, the device should not be used
+1.	Using the stereoscope, inspect the device for any large mechanical failures, such as:
+* a.	Folded Parylene
+* b.	Torn Parylene
+* c.	Metal delamination
+* d.	Incorrect thermoformed shape
+2.	Using 5x and 10x magnification (or higher), inspect the device for microscopic mechanical failures, such as:
+* a.	Parylene cracks
+* b.	Torn Parylene
+* c.	Metal cracks
+* d.	Metal delamination
+3.	If any defects are found in functional device areas, the device should not be used
 Note: defects such as Parylene cracks only in the tabs or metal cracks only in the label which do not impact the electrodes, traces, or bondpads are ok
-4.2	SHORTING AND IMPEDANCE CHECK
-Equipment: 	LCR Meter
+
+### 4.2	SHORTING AND IMPEDANCE CHECK
+Equipment: 	LCR Meter,
  		Stereoscope
-Materials: 	Platinum wire electrode
- 		Small wire or probe (2)
+
+Materials: 	Platinum wire electrode,
+ 		Small wire or probe (2),
  		PBS
-8.	Set the LCR meter to measure impedance using a 10 kHz, 20 mV signal
-9.	Place the mounted device under a stereoscope with the bondpads in view
-10.	Using two small wires or probes, probe the two bondpads to check for electrical shorting between the two electrodes
-a.	If impedance magnitude is less than 100 kΩ or impedance phase is greater than (i.e. closer to zero than) -65°, the electrodes are shorted and the device should not be used
-11.	Drop PBS on the device to cover the electrodes only
-12.	Connect the platinum wire electrode to one of the LCR probes and place the platinum wire in contact with the PBS droplet
-13.	Probe each bondpad to test channel impedance
-a.	If impedance magnitude is greater than 100 kΩ or impedance phase is less than (i.e. farther from zero than) -65°, the trace is broken and the device should not be used
-14.	Remove all probes and wires, gently rinse the device with DI water, and allow to air dry
+1.	Set the LCR meter to measure impedance using a 10 kHz, 20 mV signal
+2.	Place the mounted device under a stereoscope with the bondpads in view
+3.	Using two small wires or probes, probe the two bondpads to check for electrical shorting between the two electrodes
+* a.	If impedance magnitude is less than 100 kΩ or impedance phase is greater than (i.e. closer to zero than) -65°, the electrodes are shorted and the device should not be used
+4.	Drop PBS on the device to cover the electrodes only
+5.	Connect the platinum wire electrode to one of the LCR probes and place the platinum wire in contact with the PBS droplet
+6.	Probe each bondpad to test channel impedance
+* a.	If impedance magnitude is greater than 100 kΩ or impedance phase is less than (i.e. farther from zero than) -65°, the trace is broken and the device should not be used
+7.	Remove all probes and wires, gently rinse the device with DI water, and allow to air dry
 
 ## Lead Attachment
 Note: This section currently describes the procedure for attaching wires for interim benchtop testing. This procedure will be updated after the development of the lead attach process by Med-Ally in Y2.
-5.1	CONNECT WIRES
-Materials: 	Epo-TEK H20E Silver Epoxy
- 		Desired lead wire
+### 5.1	CONNECT WIRES
+Materials: 	Epo-TEK H20E Silver Epoxy,
+ 		Desired lead wire,
  		Kapton tape
 1.	Mix Epo-TEK H20E silver epoxy per manufacturer recommendation
 2.	Cut lead wire to desired length
@@ -131,7 +147,7 @@ a.	If possible, prevent contact with the Teflon sheet – epoxy can be separated
 8.	Repeat step 7 twice (three total N2 purges)
 9.	Bake wafers (under vacuum) for 4 hours at 85 °C
 10.	Remove device(s) from oven
-5.2	INSULATE CONNECTIONS
+### 5.2	INSULATE CONNECTIONS
 Materials: 	Loctite 4902 Epoxy
 1.	Dispense a drop of Loctite 4902 epoxy onto a slide or weigh boat
 2.	Using a toothpick, needle, or scrap wire, pick up a small volume of Loctite 4902 and dab it over each exposed wire/bondpad/silver epoxy connection, ensuring all conductive areas are covered
@@ -140,8 +156,8 @@ a.	If possible, prevent contact with the Teflon sheet – epoxy can be separated
 4.	Repeat process if any areas exposed areas remain or a stronger connection is desired
 
 ## Post Lead Attachment Inspection
-6.1	VISUAL INSPECTION
-Equipment: 	Stereoscope
+### 6.1	VISUAL INSPECTION
+Equipment: 	Stereoscope,
  		Microscope with at least 10x magnification
 1.	Using the stereoscope, inspect the device for any large mechanical failures, such as:
 a.	Folded Parylene
@@ -154,12 +170,15 @@ b.	Torn Parylene
 c.	Metal cracks
 d.	Metal delamination
 3.	If any defects are found in functional device areas, the device should not be used
-Note: defects such as Parylene cracks only in the tabs or metal cracks only in the label which do not impact the electrodes, traces, or bondpads are ok
-6.2	ELECTROCHEMICAL IMPEDANCE SPECTROSCOPY (EIS)
+
+* Note: defects such as Parylene cracks only in the tabs or metal cracks only in the label which do not impact the electrodes, traces, or bondpads are ok
+
+### 6.2	ELECTROCHEMICAL IMPEDANCE SPECTROSCOPY (EIS)
 Equipment: 	Potentiostat with faraday cage
-Materials: 	50 mL beaker
- 		Ag/AgCl reference electrode
- 		Platinum counter electrode
+
+Materials: 	50 mL beaker,
+ 		Ag/AgCl reference electrode,
+ 		Platinum counter electrode,
  		PBS
 1.	Gently rinse the fixtured cuff electrode with DI water, then place it in a 50 mL beaker with the electrodes towards the bottom of the beaker and the wires/lead towards the top
 2.	Slowly fill the beaker with PBS until the electrodes are submerged; do not add enough PBS to submerge connection point and/or lead
@@ -172,12 +191,13 @@ a.	If impedance magnitude at 1 kHz is greater than 100 kΩ or impedance phase sh
 8.	To test the insulation integrity of the lead connection point, add more PBS to the beaker until the lead connection is submerged and repeat EIS – any significant changes in impedance and phase indicate leakage in the connection point 
 9.	Remove the reference and counter electrodes from the beaker and rinse with DI water
 10.	Remove the fixtured device from the beaker and gently rinse with DI water
-6.3	CYCLIC VOLTAMMETRY (CV)
+### 6.3	CYCLIC VOLTAMMETRY (CV)
 Equipment: 	Potentiostat with faraday cage
-Materials: 	3x 50 mL beaker
- 		Ag/AgCl reference electrode
- 		Platinum counter electrode 
- 		0.05 M H2SO4
+
+Materials: 	3x 50 mL beaker,
+ 		Ag/AgCl reference electrode,
+ 		Platinum counter electrode ,
+ 		0.05 M H2SO4,
  		PBS
 1.	Gently rinse the fixtured cuff electrode with DI water, then place it in a 50 mL beaker with the electrodes towards the bottom of the beaker and the wires/lead towards the top
 2.	Fill a second 50 mL beaker with 0.5 M H¬2SO4 to a height such that, when the fixtured electrodes are added, only the electrodes will be submerged; do not add enough H2SO4 to submerge connection point and/or lead
@@ -193,7 +213,7 @@ b.	Calculate charge storage capacity
 10.	Remove the reference and counter electrodes from the beaker and rinse with DI water
 11.	Remove the fixtured device from the beaker and gently rinse with DI water
 12.	Place the device back in the empty beaker, then repeat steps 6.3.2 through 6.3.11 using PBS in place of H2¬SO4
-6.4	CROSSTALK
+### 6.4	CROSSTALK
 Equipment: 	Crosstalk setup
 1.	Connect each electrode to one channel of the crosstalk setup
 2.	Run crosstalk measurement using 0.5 V, 1 kHz sine wave
@@ -202,7 +222,7 @@ b.	Crosstalk = (Vread / Vsend) x 100
 c.	If crosstalk is greater than 5%, the device should not be used
 
 ## Packaging
-7.1	CLEAN
+### 7.1	CLEAN
 Materials: 	3x 50 mL beaker
 1.	Using a scalpel or precision scissors, cut the electrode tabs off of the cuff electrode, taking care not to damage any functional parts of the device
 2.	Using tweezers, place a droplet of IPA over each piece of tape on the bondpad tabs and gently remove the tape, taking care not to damage the device
@@ -212,7 +232,7 @@ Materials: 	3x 50 mL beaker
 6.	Move the device to the first water beaker (ensuring any portion which will be implanted is submerged) and gently agitate for 30-60 seconds
 7.	Move the device to the second water beaker (ensuring any portion which will be implanted is submerged) and gently agitate for 30-60 seconds
 8.	Remove the device from the water and allow to air dry
-7.2	PACKAGE
+### 7.2	PACKAGE
 Packaging procedure will be developed in Y2
 
 ## Appendices
