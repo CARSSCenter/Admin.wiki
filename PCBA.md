@@ -59,13 +59,13 @@ The maximum current output attainable by the circuit is 82.5mA. The high voltage
 
 
 ## Impedance Sensing
-Impedance measurement is accomplished by first sending the voltage produced by stimulation through a 10M / 2M voltage divider, then through a mux and buffer before being shown to ADC pins on the MCU. The inputs to the diff amp can be either one of the four stimulation electrodes or the enclosure ground. 
+Impedance measurement is accomplished by first sending the voltage produced by stimulation through a 10M / 2M voltage divider, then through a mux and buffer before being shown to ADC pins on the MCU. Impedance can be measured either differentially between any two electrodes or an electrode and the IPG enclosure. It can also be measured between an electrode / the IPG enclosure and the internal PCB ground. 
 
 ![Schematic impedance](https://github.com/CARSSCenter/Device/assets/124087207/741542bf-88e8-4bec-b904-b78cb18b7f38)
 
 
 ## ECG and EGG Sensing
-Sensing ECG or EEG signal is achieved using a second mux to attach one of the electrodes to one of two AD8233 biopotential filter / amplifiers, tuned to different bandwidths most appropriate for the signal under consideration.
+Sensing ECG or EEG signal is achieved using a second mux to attach one of the electrodes to one of two AD8233 biopotential filter / amplifiers, tuned to different bandwidths most appropriate for the signal under consideration. To measure one of these signals, each of the four electrodes can be connected to one of the two biopotential amplifiers using multiplexer U31.
 
 ![Schematic ECG EGG](https://github.com/CARSSCenter/Device/assets/124087207/eb8a3393-b68b-46da-acd5-cf169404eb54)
 
