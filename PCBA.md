@@ -84,7 +84,7 @@ Circuitry for neurotransmitter and pH sensing is still under development
 Circuitry for temperature and strain sensing is still under development
 
 # Layout
-The layout for this PCB was performed in Altium Designer. Source files can be found here: https://github.com/CARSSCenter/Device/tree/7bf0c19e25e65964ce9a01e7ee5fdbf1b16ee8ef/IPG%20and%20Charger/IPG%20PCBA/Source%20Files%20(Altium))
+The layout for this PCB was performed in Altium Designer. Source files can be found here: [IPG PCBA Source Files](https://github.com/CARSSCenter/Device/tree/7bf0c19e25e65964ce9a01e7ee5fdbf1b16ee8ef/IPG%20and%20Charger/IPG%20PCBA/Source%20Files%20(Altium))
 
 ![Layout](https://github.com/CARSSCenter/Device/blob/02b76c0a0388fe70e5a2d1c358896b19a8bc342e/IPG%20and%20Charger/IPG%20PCBA/images/Layout%20screenshot.png)
 
