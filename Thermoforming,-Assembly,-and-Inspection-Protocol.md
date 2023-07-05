@@ -5,10 +5,10 @@ Stereoscope
 Microscope with at least 10x magnification
 
 1.	Using the stereoscope, inspect the device for any large mechanical failures, such as:
-a.	Folded Parylene
-b.	Torn Parylene
-c.	Metal delamination
-d.	Incorrect thermoformed shape
+  a.	Folded Parylene
+  b.	Torn Parylene
+  c.	Metal delamination
+  d.	Incorrect thermoformed shape
 2.	Using 5x and 10x magnification (or higher), inspect the device for microscopic mechanical failures, such as:
 a.	Parylene cracks
 b.	Torn Parylene
