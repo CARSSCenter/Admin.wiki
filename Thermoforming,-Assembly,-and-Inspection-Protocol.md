@@ -1,7 +1,9 @@
 ## Post-Fabrication Inspection
 2.1	VISUAL INSPECTION
-Equipment: 	Stereoscope
- 		Microscope with at least 10x magnification
+Equipment: 
+Stereoscope
+Microscope with at least 10x magnification
+
 1.	Using the stereoscope, inspect the device for any large mechanical failures, such as:
 a.	Folded Parylene
 b.	Torn Parylene
