@@ -1,5 +1,7 @@
 # Thin Film Fabrication Protocol - Helical Parylene C Cuff Electrodes
 
+![Process Flow Diagram](https://github.com/CARSSCenter/Device/blob/f44510a3a62398363facdd4aafa5120f3f6c18ee/Parylene%20Cuff%20Electrode/Microfabrication/Process%20flow%20diagram.png)
+
 ## 1 Deposit Base Parylene C
 
 1.1	DRYBAKE
