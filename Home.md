@@ -1,7 +1,19 @@
 Welcome to the [Center for Autonomic Nerve Recording and Stimulation Systems](https://sites.usc.edu/carss/) Center wiki! This wiki will serve as a guide to the technology developed at the CARSS Center and to develop your own derivative protocols, as well as guides for testing protocols and fixtures. Hardware design files, software, firmware, and technical reports can be found in the associated [CARSS Github Device repository](https://github.com/CARSSCenter/Device), the [Admin Repository](https://github.com/CARSSCenter/Admin) is for further announcements and project developments, and the [Discussions Forum](https://github.com/CARSSCenter/Admin/discussions) is a place for you to voice your questions and opinions, and engage in an active conversation with the CARSS and broader relevant device community.
 
-### Introduction to CARSS
+## Introduction to CARSS
 CARSS is part of National Institute of Health (NIH) Human Open Research Neural Engineering Technologies (HORNET) initiative for open-architecture, open-source implantable neuromodulation system. We are a collaborative team from the University of Southern California (USC, Los Angeles, CA), Medipace Inc. (Pasadena, CA), and Med-Ally LLC (Goose Creek, SC) seeking to make implantable devices targeting the peripheral nervous system accessible and affordable through sustainable open-source efforts.
+
+## Project Plan
+### Year 1
+* The CARSS center launch
+* The website, wiki, and repository published
+* First designs and integration blueprints
+### Year 2
+* NEST module testing
+* Full integration blueprints
+### Year 3
+* Documentation releases
+* Demo system integration 
 
 # Disclaimer
 The information included in this presentation is preliminary and subject to revision upon completion of the program.  No representation or warranty, express or implied, is provided in relation to the accuracy, correctness, completeness, or reliability of the information, opinions, or conclusions expressed herein. 
