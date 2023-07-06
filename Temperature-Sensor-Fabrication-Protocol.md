@@ -1,5 +1,3 @@
-Revision 1 - 17 June 2023
-
 ![Temperature 3](https://github.com/CARSSCenter/Admin/assets/124087207/d1736c31-08a2-48f3-a76d-e953c8f614d0)
 ![Temperature 1](https://github.com/CARSSCenter/Admin/assets/124087207/fb3f79f0-242d-4cb6-85b5-79bb7523a702)
 
