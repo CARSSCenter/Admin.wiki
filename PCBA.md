@@ -35,7 +35,13 @@ Buffer circuitry is included for using a thermistor to monitor the temperature o
 
 
 ### Magnet Sensor
-A magnetic sensor BD020 (U8) and supporting circutry disconnects the battery from the supply voltage generating circuitry in the presence of a magnetic field. It should be noted that charging circuitry is still connected to the batteries when a magnetic field is present. However, as digital enable pins that affect charging rate will be in an undetermined state, and no thermal monitoring circuitry will be available to check the temperature of the PCB or battery during charging, we do not recommend charging this board in the presence of a magnetic field.
+A magnetic sensor BD020 (U8) and supporting circutry can be used by a patient or a physician to manage the power state of the IPG. The circuit was designed for performing the following three functions, depending on the duration of magnet contact with the skin above the IPG:
+
+    Wakeup (1-6 sec): IPG wakes up from the shutdown state
+    Reset (12-20 sec): IPG reboots
+    Shutdown (24-40 sec): IPG goes into a very low power mode for long-term storage
+
+The function of the magnetic sensor depends on the implementation of an appropriate firwmare version. Please consult firmware documentation for implementation details.
 
 ![Schematic battery and mag switch](https://github.com/CARSSCenter/Device/assets/124087207/14a5a014-28d1-4be4-9a27-b2ebab15788c)
 
