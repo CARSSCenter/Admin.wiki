@@ -1,1 +1,1 @@
-This page will contain details concerning the software and user interfaces developed at the CARSS Center.
+This page will contain details concerning the software and user interfaces developed at the CARSS Center for use in conjunction with the IPG and mobile app.
