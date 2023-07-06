@@ -21,7 +21,7 @@ The 5V from U503 feeds into two LTC4065LEDC battery charging ICs (U2 and U4) tha
 ![Schematic charge controllers and protection](https://github.com/CARSSCenter/Device/assets/124087207/4413e3c5-6e94-455f-9812-e18d07c5f585)
 
 ### Digital and analog voltage generation
-The buffered battery voltages are used to generate three separate 3.3V rails using three independent AP7354D low dropout regulators. The digital supply, DVDD, supplies power to the MCU and BLE circuitry. The stimulation supply, VDDS, supplies voltage to low-voltage components in the stimulation and impedance sensing circuitry. The analog supply, VDDA, supplies voltage to the ECG and EGG circuits.
+The buffered battery voltages are used to generate three separate 3.3V rails using three independent AP7354D low dropout regulators. The digital supply, DVDD, supplies power to the MCU and BLE circuitry. The stimulation supply, VDDS, supplies voltage to low-voltage components in the stimulation and impedance sensing circuitry. The analog supply, VDDA, supplies voltage to the ECG and EMG circuits.
 
 ![Schematic DVDD Supply](https://github.com/CARSSCenter/Device/assets/124087207/f64806b2-8fb9-4fe3-add8-a6028bd0014d)
 
