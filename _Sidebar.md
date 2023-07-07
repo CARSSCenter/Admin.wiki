@@ -6,6 +6,7 @@
   * [Standard Leads](https://github.com/CARSSCenter/Admin/wiki/Leads)
   * [Branch Nerve Cuff](https://github.com/CARSSCenter/Admin/wiki/Branch-Nerve-Cuff)
     * [Fabrication and Thermoforming](https://github.com/CARSSCenter/Admin/wiki/Fabrication-of-the-Branch-Nerve-Cuff)
+    * [Design Selection](https://github.com/CARSSCenter/Admin/wiki/Design-Selection-%E2%80%90-Branch-Nerve-Cuff)
   * [Physical and Chemical Sensors](https://github.com/CARSSCenter/Admin/wiki/Sensors)
     * [Capacitive Strain Sensors - Testing and Encapsulation](https://github.com/CARSSCenter/Admin/wiki/Capacitive-Strain-Sensors:-specifications,-encapsulation,-and-performance-on-the-benchtop)
     * [Temperature sensor fabrication](https://github.com/CARSSCenter/Admin/wiki/Temperature-Sensor-Fabrication-Protocol)
