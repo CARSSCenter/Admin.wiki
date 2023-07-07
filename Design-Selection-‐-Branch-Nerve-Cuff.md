@@ -18,6 +18,10 @@ To achieve each of these requirements, the following design decisions were made:
 The microfabricated cuff is made of Parylene C as the backbone and insulation material and platinum as the conductive material. Both materials are compatible with existing, well-established microfabrication techniques, are biocompatible, and have been used extensively in chronic implants. The Med-Ally leads (as used in all NESTs and described in NEST 3) are made entirely of biocompatible materials and are attached to the microfabricated cuff either using a welding/bonding process (which does not add any additional material) or using biocompatible silver epoxy (Epo-TEK MED H20E). The connection point is insulated with medical grade silicone or epoxy.
 ### 1.2	CUFF DIMENSIONS
 Helical electrodes and circumferential electrodes were considered. The electrode height (see figure below) for each cuff size was selected to allow the electrode to wrap 1.5 times around the largest nerve diameter in the size range. For helical electrode designs, the angle of the electrode was selected to ensure the cuff did not overlap itself (electrode turn gap > 0 in the figure below) when wrapped around any nerve diameter in the size range. The electrode width was defined by stimulation requirements (described later in this section). 
+
+![Cuff design 1](https://github.com/CARSSCenter/Admin/assets/124087207/d49def71-a959-4d52-8d0b-6912001d1810)
+
+
 ### 1.3	SELF-SIZING PROPERTY
 The backbone material, Parylene C, is a thermoplastic polymer, allowing it to be thermoformed and permanently hold a 3D shape. Parylene C is also flexible, allowing it to be manually and temporarily flexed out of its formed shape. The microfabricated cuff electrode is thermoformed into a cuff shape matching the smallest diameter in the corresponding size range (i.e. 0.5 mm for small, 0.7 mm for large). After thermoforming, the cuff can be manually expanded to a larger size, then closes back to its original size when released. When expanded and placed on the nerve (with diameter greater than or equal to the cuff), the cuff closes until it contacts the nerve.
 ### 1.4	ELECTRODE SPACING
@@ -44,6 +48,9 @@ The surface area of the electrodes was dictated by charge injection limits and d
       * 600 μm x 2000 μm rectangular electrode: 51 μC/cm2
 ### 1.6	ELECTRODE SHAPE
 Rather than using one large rectangular electrode, an array of closely packed, shorted microelectrodes was used. This prevents the high likelihood of cracking in the large electrode area during handling or stimulation by reducing the size of the large metal area and adding open areas in the electrode where the top and bottom Parylene layers can adhere to each other.
+
+![Cuff design 2](https://github.com/CARSSCenter/Admin/assets/124087207/86bb59d3-b0e6-4291-b644-aad02f1934bc)
+
 Based on the typical VNS parameters listed in the previous paragraph and a charge storage capacity of 100 μC/cm2, the required electrode area and number of subelectrodes was calculated:
 
 VNS Stimulation   Parameters | Charge Per Phase | Required Electrode   Area | Number of   Microelectrodes
@@ -68,6 +75,9 @@ The minimum allowable trace width (to prevent overheating) was dictated by maxim
 There are numerous mechanical designs which would meet the device requirements. Several experts in the field stated no preference on backbone and electrode shape for surgical, anatomical, or electrochemical considerations. To select a mechanical design, several designs were fabricated and tested to determine the best option for fabrication, surgical handling, and potential failure modes. The design options are described in this section; details on the fabricated designs and testing protocol is described later in this document.
 The microfabricated cuff has three regions: the backbone, the tail, and the lead. As shown in the image below, the backbone is the main body of the device which holds the electrodes and forms the cuff architecture, the tail extends from the backbone and connects the electrodes to the lead with insulated traces, and the lead attaches to the traces at the end of the tail at the lead attachment point.
 
+
+![Cuff design 3](https://github.com/CARSSCenter/Admin/assets/124087207/2c42fa9a-7cfa-4d49-91cf-546c67e841f8)
+
 _Note: In all images in the remainder of this section, the shape of the flat electrode array (as it is fabricated) is shown on the left, and the electrode array after thermoforming into shape is shown on the right. Only the Parylene is shown in these images, the electrodes are not drawn in._
 
 
@@ -82,17 +92,32 @@ Design A not considered for final design
 * Dual helical cuff (opposite directions)
 * 360°+ electrode coverage over a ~1.5-3 mm span (single helical cuff width)
   
+![Cuff design 4](https://github.com/CARSSCenter/Admin/assets/124087207/32571620-ffe9-40fe-83ae-333960b2a197)
+![Cuff design 5](https://github.com/CARSSCenter/Admin/assets/124087207/411e364c-cd26-441a-b06f-67afd47aaa2b)
+
+
 2.1.3	Design C: I-Shaped (tilted, same)
 * Dual helical cuff (same direction)
 * 360°+ electrode coverage over a ~1.5-3 mm span (single helical cuff width)
   
+![Cuff design 6](https://github.com/CARSSCenter/Admin/assets/124087207/59f22a83-421a-41e3-ad70-84febd1f6048)
+![Cuff design 7](https://github.com/CARSSCenter/Admin/assets/124087207/2f36a3b8-213e-426f-a034-6041c4535806)
+
 2.1.4	Design D: I-shaped (straight)
 * Dual circumferential cuff
 * ~335° electrode coverage over a ~0.5-1 mm span (electrode width)
+
+![Cuff design 8](https://github.com/CARSSCenter/Admin/assets/124087207/850b4cf2-f5f0-4fd5-9980-a4cb64a58ab5)
+![Cuff design 9](https://github.com/CARSSCenter/Admin/assets/124087207/bfb14173-9bb0-4030-ae3d-25c7b38977d1)
+
   
 2.1.5	Design E: Full cuff
 * Single circumferential cuff with 2 isolated electrodes
 * ~355° electrode coverage over a ~0.5-1 mm span (electrode width)
+
+![Cuff design 10](https://github.com/CARSSCenter/Admin/assets/124087207/1551dc75-ba14-4d29-a740-97400eec2daf)
+![Cuff design 11](https://github.com/CARSSCenter/Admin/assets/124087207/d2bc3d19-46e0-495c-a480-c098167da0ad)
+
   
 ### 2.2	CABLE ROUTING DESIGNS
 To connect the electrodes to the lead, a tail must be attached to the backbone to connect metal traces from each electrode to a bondpad which connects to the lead. The tail must have some length (~2 cm) and slack to allow for motion during the implantation procedure and any motion of the nerve relative to the point where the lead is anchored. The considered tail options are listed here with some potential issues and advantages.
@@ -104,23 +129,47 @@ Tail 1 not considered for final design
 2.2.2	Tail 2: Centered
 * Any torque on tail will be centered on cuff
 * Difficult to implement with fins or full cuff designs
-  
+
+![Cuff design 12](https://github.com/CARSSCenter/Admin/assets/124087207/eeafd06e-cacb-486d-ad87-1dee8406f675)
+![Cuff design 13](https://github.com/CARSSCenter/Admin/assets/124087207/1380b3a4-dc76-4d0c-8d1c-4cd795b47667)
+
 2.2.3	Tail 3: U-turn
 * Prevents torque by adding more slack (service loop)
+
+![Cuff design 14](https://github.com/CARSSCenter/Admin/assets/124087207/2264e2ee-abd7-4cf4-a441-4931abcaefb2
+![Cuff design 15](https://github.com/CARSSCenter/Admin/assets/124087207/2823a417-17d6-4052-8528-cb63c3dbbda1)
+)
+
+
    
 2.2.4	Optional Serpentine Strain Relief
 * Auxetic structure to allow stretching
 * Could be added at any point in the tail
+
+![Cuff design 16](https://github.com/CARSSCenter/Admin/assets/124087207/37d94b45-2865-462e-879c-e2c43d338e07)
+![Cuff design 17](https://github.com/CARSSCenter/Admin/assets/124087207/69df67aa-f622-464a-bb77-29efb0b172cc)
+
+
   
 ### 2.3	NERVE INSULATION
 Insulation of the nerve between the electrodes is critical to constrain the electric field during stimulation. Insulation can be done either with Parylene (fabricated with the rest of the cuff) or PDMS (either a separate cuff added at the end or molded onto the Parylene backbone). Several options (listed here) were considered for nerve insulation.
 2.3.1	Solid Parylene
 * Design E: Full cuff
+
+![Cuff design 18](https://github.com/CARSSCenter/Admin/assets/124087207/92e4bc9b-38d5-41b5-b517-9cdf58632779)
+![Cuff design 19](https://github.com/CARSSCenter/Admin/assets/124087207/13fe453d-ef0d-4150-9b10-61a0ab339396)
+
+
     
 2.3.2	Parylene Fins
 * Designs A-D: Parylene fins added between electrodes
 * More mechanically flexible than solid Parylene cuff
 * E-field leakage between the fins
+
+![Cuff design 20](https://github.com/CARSSCenter/Admin/assets/124087207/3d106b8a-b43b-48fb-a227-932ac3e7d6b7)
+![Cuff design 21](https://github.com/CARSSCenter/Admin/assets/124087207/a852506f-6f72-44de-877d-feca64fee8e1)
+
+
   
 2.3.3	PDMS Insulation
 * Separate molded PDMS cuff (can be attached to Parylene or added separately after implantation)
@@ -183,6 +232,9 @@ ii.	Captures if any device geometries are difficult to work with
 2.	Test 2a (Post-Thermoform Inspection - Shape): Calculate the fabrication yield for all devices of a given design, where devices that do not hold the fixtured shape are failures
    * Determines if any geometries are prone to thermoforming shape failures
 3.	Inspect parts using a 10x microscope at each of the inspection points shown below
+
+![Cuff design 22](https://github.com/CARSSCenter/Admin/assets/124087207/b58b5a0b-c634-49c3-a810-a95d45f4cbfe)
+
  
 4.	Test 2b (Post-Thermoform Inspection - Cracking): Count the total length of cracks in the Parylene in a 0.25x0.25 mm square area at each inspection point
    * Determines if any geometries are more prone to cracking during fabrication and at what location cracks are more common
