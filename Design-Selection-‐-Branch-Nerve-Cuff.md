@@ -303,37 +303,60 @@ f.	Adjust cuff (if needed) to close snugly around nerve
 ### 3.3	SCORE CALCULATIONS
 Results of each test were scaled to produce a score from 0 to 1 for each tested device and each design component, with 0 being the worst score and 1 being the best score. Tests were also weighted, with higher weights given to more important or more significant tests. Details of how scores were calculated and weights were selected are below:
 Test 1: Fabrication Difficulty
-Design Score=1-(avg fixturing time (single design)-min fixturing time (all parts))/(max fixturing time (all parts)-min fixturing time (all parts) )
+
+$$ Design Score=1-(avg fixturing time (single design)-min fixturing time (all parts))/(max fixturing time (all parts)-min fixturing time (all parts) ) $$
+
 _Note: parts with fixturing times more than 2 standard deviations above the mean were considered outliers and not used for score calculations_
+
 Test 2a: Post-Thermoform Inspection – Shape
-Design Score=yield (single design)
+
+$$ Design Score=yield (single design) $$
+
 Test 2b: Post-Thermoform Inspection – Cracking
 
-Design Score=yield (single design)
+$$ Design Score=yield (single design) $$
+
 Test 2b: Post-Thermoform Inspection – Cracking
-Design Score (max cracks)=1-(max cracks per area (single design))/(max cracks per area (all parts))
-Design Score (avg cracks)=1-(avg cracks per area (single design))/(max cracks per area (all parts))
-Design Score=(Design Score (max cracks)+Design Score (avg cracks))/2
+
+$$ Design Score (max cracks)=1-{(max cracks per area (single design)) \over (max cracks per area (all parts))} $$
+$$ Design Score (avg cracks)=1-{(avg cracks per area (single design)) \over (max cracks per area (all parts))} $$
+$$ Design Score=(Design Score (max cracks)+Design Score (avg cracks))/2 $$
+
 Test 3a: Opening Force – Preliminary
-Design Score (X mm opening)=1-(avg force @ X mm (single design)-min force @ X mm (all parts))/(max force @ X mm (all parts)-min force @ X mm (all parts) )
-Design Score=(Design Score (0.8 mm)+Design Score (1.2 mm)+Design Score (1.6 mm)+Design Score (2.4 mm))/4
+
+$$ Design Score (X mm opening) = 1-{(avg force @ X mm (single design)-min force @ X mm (all parts)) \over (max force @ X mm (all parts)-min force @ X mm (all parts) ) } $$
+$$ Design Score=(Design Score (0.8 mm)+Design Score (1.2 mm)+Design Score (1.6 mm)+Design Score (2.4 mm))/4 $$
+
 Test 3b: Opening Force – Cycled
-Design Score (X mm opening)=1-(avg force decrease @ X mm (single design)-min force decrease @ X mm (all parts))/(max force decrease @ X mm (all parts)-min force decrease @ X mm (all parts) )
-Design Score=(Design Score (0.8 mm)+Design Score (1.2 mm)+Design Score (1.6 mm)+Design Score (2.4 mm))/4
+
+$$ Design Score (X mm opening)=1-{(avg force decrease @ X mm (single design)-min force decrease @ X mm (all parts)) \over (max force decrease @ X mm (all parts)-min force decrease @ X mm (all parts) )} $$
+$$ Design Score=(Design Score (0.8 mm)+Design Score (1.2 mm)+Design Score (1.6 mm)+Design Score (2.4 mm))/4 $$
+
 Test 4: Implantation Difficulty
-Design Score=1-(ranking (single design)-highest rank (all parts))/(highest rank (all parts) )
+
+$$ Design Score=1-{(ranking (single design)-highest rank (all parts)) \over (highest rank (all parts) )} $$
+
 Test 5: Cuff Movement
-Design Score=1-(avg movement distance (single design))/(max⁡movement distance (all parts) )
+
+$$ Design Score=1-{(avg movement distance (single design)) \over (max⁡movement distance (all parts) )} $$
+
 Test 6a: Post-Implant Inspection – Shape
-Design Score=yield (single design)
+
+$$ Design Score=yield (single design) $$
+
 Test 6b: Post-Implant Inspection – Cracking
-Design Score (max cracks)=1-(max cracks per area (single design))/(max cracks per area (all parts))
-Design Score (avg cracks)=1-(avg cracks per area (single design))/(max cracks per area (all parts))
-Design Score=(Design Score (max cracks)+Design Score (avg cracks))/2
+
+$$ Design Score (max cracks)=1-{(max cracks per area (single design)) \over (max cracks per area (all parts))} $$
+$$ Design Score (avg cracks)=1-{(avg cracks per area (single design)) \over (max cracks per area (all parts))} $$
+$$ Design Score=(Design Score (max cracks)+Design Score (avg cracks))/2 $$
+
 Test 7a: Pull Failure – Perpendicular
-Design Score=(avg failure force (single design)-min failure force (all parts))/(max failure force (all parts)-min failure force (all parts))
+
+$$ Design Score= {(avg failure force (single design)-min failure force (all parts)) \over (max failure force (all parts)-min failure force (all parts))} $$
+
 Test 7b: Pull Failure – Parallel
-Design Score=(avg failure force (single design)-min failure force (all parts))/(max failure force (all parts)-min failure force (all parts))
+
+$$ Design Score={(avg failure force (single design)-min failure force (all parts)) \over (max failure force (all parts)-min failure force (all parts))} $$
 
 3.3.1 Test Weights
   | Test | Weight
