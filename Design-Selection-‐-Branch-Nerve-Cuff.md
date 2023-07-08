@@ -301,4 +301,206 @@ f.	Adjust cuff (if needed) to close snugly around nerve
 3.	Mount cuff on nerve underneath the load cell, then pull the tail end parallel to the nerve in the direction of the tail until failure (n=2 per design)
 4.	Test 7b (Pull Failure - Parallel): Measure the force at failure and record the failure point
 ### 3.3	SCORE CALCULATIONS
-TBD
+Results of each test were scaled to produce a score from 0 to 1 for each tested device and each design component, with 0 being the worst score and 1 being the best score. Tests were also weighted, with higher weights given to more important or more significant tests. Details of how scores were calculated and weights were selected are below:
+Test 1: Fabrication Difficulty
+Design Score=1-(avg fixturing time (single design)-min fixturing time (all parts))/(max fixturing time (all parts)-min fixturing time (all parts) )
+_Note: parts with fixturing times more than 2 standard deviations above the mean were considered outliers and not used for score calculations_
+Test 2a: Post-Thermoform Inspection – Shape
+Design Score=yield (single design)
+Test 2b: Post-Thermoform Inspection – Cracking
+
+Design Score=yield (single design)
+Test 2b: Post-Thermoform Inspection – Cracking
+Design Score (max cracks)=1-(max cracks per area (single design))/(max cracks per area (all parts))
+Design Score (avg cracks)=1-(avg cracks per area (single design))/(max cracks per area (all parts))
+Design Score=(Design Score (max cracks)+Design Score (avg cracks))/2
+Test 3a: Opening Force – Preliminary
+Design Score (X mm opening)=1-(avg force @ X mm (single design)-min force @ X mm (all parts))/(max force @ X mm (all parts)-min force @ X mm (all parts) )
+Design Score=(Design Score (0.8 mm)+Design Score (1.2 mm)+Design Score (1.6 mm)+Design Score (2.4 mm))/4
+Test 3b: Opening Force – Cycled
+Design Score (X mm opening)=1-(avg force decrease @ X mm (single design)-min force decrease @ X mm (all parts))/(max force decrease @ X mm (all parts)-min force decrease @ X mm (all parts) )
+Design Score=(Design Score (0.8 mm)+Design Score (1.2 mm)+Design Score (1.6 mm)+Design Score (2.4 mm))/4
+Test 4: Implantation Difficulty
+Design Score=1-(ranking (single design)-highest rank (all parts))/(highest rank (all parts) )
+Test 5: Cuff Movement
+Design Score=1-(avg movement distance (single design))/(max⁡movement distance (all parts) )
+Test 6a: Post-Implant Inspection – Shape
+Design Score=yield (single design)
+Test 6b: Post-Implant Inspection – Cracking
+Design Score (max cracks)=1-(max cracks per area (single design))/(max cracks per area (all parts))
+Design Score (avg cracks)=1-(avg cracks per area (single design))/(max cracks per area (all parts))
+Design Score=(Design Score (max cracks)+Design Score (avg cracks))/2
+Test 7a: Pull Failure – Perpendicular
+Design Score=(avg failure force (single design)-min failure force (all parts))/(max failure force (all parts)-min failure force (all parts))
+Test 7b: Pull Failure – Parallel
+Design Score=(avg failure force (single design)-min failure force (all parts))/(max failure force (all parts)-min failure force (all parts))
+
+3.3.1 Test Weights
+  | Test | Weight
+-- | -- | --
+1 | Fabrication   Difficulty | 1
+2a | Post-Thermoform   Inspection – Shape | 1
+2b | Post-Thermoform   Inspection – Cracking | 3
+3a | Opening Force   – Preliminary | 2
+3b | Opening Force   – Cycled | 1
+4 | Implantation   Difficulty | 1
+5 | Cuff Movement | 0*
+6a | Post-Implant   Inspection – Shape | 1
+6b | Post-Implant   Inspection – Cracking | 3
+7a | Pull Failure   – Perpendicular | 2
+7b | Pull Failure   – Parallel | 2
+
+_* no movement was observed qualitatively, so test 5 was not considered for design selection_
+
+### 3.4 Design Selection Results
+The design selection protocol was performed on n=6 parts for each design and yielded the following results. Full dataset is included as a separate attachment.
+
+Although these scores indicate that E3- and D2f performed best, this list of designs is not exhaustive, and the component scores should be considered to select the best design. 
+
+Scores were compared and separated for each design component (backbone shape, tail shape, other features, and annealing temperature) to produce component scores:
+
+These preliminary scores show that all backbones performed similarly, with B and E slightly outperforming the others. Tail 3 significantly outperformed tail 2, with the serpentine strain relief decreasing scores. Fins improved scores for fabrication steps (tests 1 and 2) but was the most difficult to implant (test 4). Parts with a 100 °C base anneal (moderate curl) performed better than those with high temperature anneal (high curl) or no anneal (flat).
+
+Based on these results, two backbone shapes have been tentatively selected: 
+
+1.	B3-: I-shaped (tilted, opposite) with u-turned tail
+2.	E3-: Full cuff with u-turned tail
+
+When testing is completed, the final selections will be re-evaluated.
+
+The curvature due to the base anneal used in these test parts (towards the base layer) was calculated using the model described in Thielen and Meng 2023 [9]. In the functional parts, we are aiming for curvature in the opposite direction (curling towards the top layer) so that the exposed metal will be in contact with the nerve. This curvature is accomplished by adjusting the ratio of the base to top layer thickness. The following parameters were used for this calculation:
+
+Parameter | Value   (Test Parts) | Value   (Real Parts)
+-- | -- | --
+Base Parylene   Width | 1200 µm | 880 µm
+Top Parylene   Width | 1200 µm | 580 µm   * average   of 280 µm width across microelectrode openings and 880 µm   width between microelectrode openings
+Total   Parylene Thickness | 8.6 µm | 10 µm   * Thickest   that will not crack when thermoformed to 0.5 mm diameter
+Base to Top   Parylene Thickness Ratio (variable) | 3.33:5.27 | 3:7 to 7:3   * Minimum   Parylene thickness of 3 µm to ensure good insulation
+Parylene   Stress | 7.8 MPa (at   90 °C)   9.4 MPa (at   100 °C)   17.5 MPa (at   150 °C   * From fit   data 90 °C (highest fabrication processing temperature), 100 °C,   and 150 °C in Thielen and Meng 2023 | 7.8 MPa       * From fit   data at 90 °C (highest fabrication processing temperature) in   Thielen and Meng 2023
+Metal Width | 0 | 568 µm   * average   of 760 µm width across microelectrode openings and 376 µm   width between microelectrode openings
+Metal   Thickness | 0 | 220 nm   * 20 nm Ti   + 25 nm Pt + 150 nm Au + 25 nm Pt
+Metal Stress | 0 | -100 MPa   * From fit   data in Thielen and Meng 2023
+
+This yields the following results:
+
+Base Anneal   (Test Parts) | Curvature Diameter   (Test Parts) |   | Curvature Diameter   (Real Parts) | Parylene Thicknesses   (Real Parts)
+-- | -- | -- | -- | --
+60 °C | Flat | → | Flat | 4.5 µm   base   5.5 µm   top
+100 °C | -21 mm | → | 21 mm | 4 µm   base   6 µm   top
+150 °C | -3.5 mm | → | 7.5 mm   * minimum diameter   within constraints | 3 µm   base   7 µm   top
+
+## 4 Final Design Summary
+Electrode Size: 
+
+* Small/helical cuff: 3x18 200 μm microelectrodes (1.70 mm2 total area)
+* Large/helical cuff: 4x22 200 μm microelectrodes (2.77 mm2 total area)
+* Small/circumferential cuff: 9x14 200 μm microelectrodes (1.70 mm2 total area, 1.56 mm2 contact area with smallest nerve)
+* Large/circumferential cuff: 6x18 200 μm microelectrodes (3.39 mm2 total area, ~1.60 mm2 area in contact with smallest nerve)
+
+Backbone Shape (two options):
+* I-shaped, tilted, opposite directions with u-turned tail
+* Full cuff with u-turned tail
+
+Parylene Thickness:
+* 4 µm base + 6 µm top (promotes mild curvature towards top layer)
+
+Mask Design: 
+* 4x36 µm traces to each electrode, connected at periodic intervals
+* 36 µm gap between traces
+* 20 µm or greater gap between all metal edges and Parylene edges (i.e. metal edge is insulated by at least 20 µm wide Parylene)
+
+CAD files (3D model and 2D mask layout) are available on the CARSS Center GitHub.
+
+## 5 Attachment from Lead to Parylene
+Med-Ally is working to develop a process to attach the Parylene cuff to their leads. This will be completed in Y2. In the interim, the leads (or other wires for benchtop testing) can be attached to the traces of the Parylene cuff using conductive silver epoxy (Epo-TEK MED H20E)
+
+## 6 Testing
+A battery of tests will be used to ensure the parts are working as designed on the benchtop and in vivo. Detailed testing plans will be developed in Y2, but the section below outlines the tests that will be included.
+
+### 6.1	VISUAL INSPECTION
+* Optical microscopy
+* Electron microscopy
+
+### 6.2	MECHANICAL TESTING
+* T-peel testing (adhesion strength)
+* Motion of nerves
+   * Nerve phantom in matrix on shaker table
+* Nerve compression
+   * Requirements: <20 mm Hg pressure (chronic), <80 mm Hg pressure (acute)
+
+### 6.3	ELECTRICAL TESTING
+* Identify defects (shorts/cracks)
+* Leakage (insulation integrity)
+
+### 6.4	ELECTROCHEMICAL TESTING
+* Cyclic voltammetry (CV): determine charge storage capacity, electrode surface area
+* Electrochemical impedance spectroscopy (EIS): determine electrode impedance, device integrity
+* Cross talk: determine insulation integrity, defects
+
+### 6.5	ACCELERATED LIFETIME TESTING
+* Saline with reactive oxygen species
+* Repeat visual and electrochemical testing
+
+## 7 Timeline
+
+Y1 | Q4 | Aug 2023 | Complete first design of microfabricated cuff (documentation and   prototype)
+-- | -- | -- | --
+Y2 | Q2 | Feb 2023 | Complete first design of surgical placement tool (documentation and   prototype)
+Develop test procedures and performance metrics
+Q4 | Aug 2024 | Demonstrate benchtop reliability of cuff and placement tool
+Y3 | Q1 | Nov 2024 | Release feature-complete documentation and open-source libraries
+Establish collaborations with other HORNET teams
+Q4 | Aug 2025 | Complete evaluation of cuff and placement tool
+
+# Appendix: Test 4 / Implantation Difficulty
+After the successful microfabrication of the Parylene device, a preliminary implantation test on a nerve-like model was performed. Overcooked wet noodles were used owing to their physical properties being close to nerves and being in the sub-mm range. 
+
+A noodle is elevated by two glass slides at its extremities. The Parylene device is opened by a tweezer extended by one straight metal wire at each handling tip. Then it is put on the noodle before cuffing it when retracting the two wires from the device.
+
+The goal of this preliminary approach is to assess all the main parameters to properly place the device and to sort all the different designs according to the placement difficulty.
+
+Several parameters were retained to appraise the placement difficulty.
+1.	Wire placement: The two wires must be perfectly joined without crossing each other. In this case, the two wires couldn’t enter the cuff.
+2.	Device orientation: A particular heed should be paid to ensure that the cuff is open in the correct position, facing down. 
+3.	Opening range trade-off: Large cuff opening enable an easier placement but increases the chance that the cuff goes out of the wires. 
+4.	Incomplete cuffing: When placed on the noodle, part of the backbone can be partially folded, preventing the cuff from perfectly cuffing the nerve.
+
+Each of the 8 fabricated designs were evaluated.
+
+Evaluation by their backbones:
+* B and C are quite equivalent during the placement procedure. Their main issue is that they easily create partial folding, and the end of the cuff does not fully cuff the noodle.
+* D is equivalent to B and C but tends to not create partial folding.
+* Df is difficult to operate when trying to open it as some fins easily go out from the wire.
+* E is the least difficult one to place.
+
+Evaluation by their tail:
+
+As we must hold the device by its extremities when placing the wires, a 3 U-turn tail is much more practical than a 2-centered tail generally. But this observation is only linked to this placement procedure which is not optimal yet.
+Sorting from the easiest to place to the most difficult:
+
+1.	E3-: Full cuff, u-turn tail 
+2.	D2-: I-shaped/straight, centered tail 
+3.	C3-: I-shaped/tilted/same, u-turn tail 
+4.	C2-: I-shaped/tilted/same, centered tail, B2-: I-shaped/tilted/opposite, centered tail 
+5.	B2s: I-shaped/tilted/opposite, centered tail with serpentine 
+6.	D3f: I-shaped/straight with fins, u-turn tail 
+7.	D2f: I-shaped/straight with fins, centered tail 
+
+# References
+[1]	B. Koo, S. D. Ham, S. Sood, and B. Tarver, “Human vagus nerve electrophysiology: A guide to vagus nerve stimulation parameters,” J. Clin. Neurophysiol., vol. 18, no. 5, pp. 429–433, 2001, doi: 10.1097/00004691-200109000-00007.
+
+[2]	J. W. Wheless, A. J. Gienapp, and P. Ryvlin, “Vagus nerve stimulation (VNS) therapy update,” Epilepsy Behav., vol. 88, pp. 2–10, 2018, doi: 10.1016/j.yebeh.2018.06.032.
+
+[3]	“Physician’s Manual VNS Therapy Generator and Lead Manual for Depression.” LivaNova USA, Inc., Houston, TX, 2022.
+
+[4]	“Physician’s Manual VNS Therapy Generator and Lead Manual for Epilepsy.” LivaNova USA, Inc., Houston, TX, 2022.
+
+[5]	S. F. Cogan, K. A. Ludwig, C. G. Welle, and P. Takmakov, “Tissue damage thresholds during therapeutic electrical stimulation,” J. Neural Eng., vol. 13, no. 2, 2016, doi: 10.1088/1741-2560/13/2/021001.
+
+[6]	T. L. Rose and L. S. Robblee, “Electrical Stimulation with Pt Electrodes. VIII. Electrochemically Safe Charge Injection Limits with 0.2 MS Pulses,” IEEE Trans. Biomed. Eng., vol. 37, no. 11, pp. 1118–1120, 1990, doi: 10.1109/10.61038.
+
+[7]	A. N. Ivanovskaya et al., “Electrochemical Roughening of Thin-Film Platinum for Neural Probe Arrays and Biosensing Applications,” J. Electrochem. Soc., vol. 165, no. 12, pp. G3125–G3132, 2018, doi: 10.1149/2.0171812jes.
+
+[8]	R. V Shannon, “A model of safe levels for electrical stimulation,” IEEE Trans. Biomed. Eng., vol. 39, no. 4, pp. 424–426, 1992.
+
+[9]	B. Thielen and E. Meng, “Characterization of thin film Parylene C device curvature and the formation of helices via thermoforming,” J. Micromechanics Microengineering2, 23AD, doi: 10.1088/1361-6439/acdc33.
