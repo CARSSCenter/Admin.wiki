@@ -378,9 +378,19 @@ _* no movement was observed qualitatively, so test 5 was not considered for desi
 ### 3.4 Design Selection Results
 The design selection protocol was performed on n=6 parts for each design and yielded the following results. Full dataset is included as a separate attachment.
 
+![Table 1](https://github.com/CARSSCenter/Admin/assets/124087207/b5051175-4be4-4e4a-8b20-f40b004c3872)
+
 Although these scores indicate that E3- and D2f performed best, this list of designs is not exhaustive, and the component scores should be considered to select the best design. 
 
 Scores were compared and separated for each design component (backbone shape, tail shape, other features, and annealing temperature) to produce component scores:
+![Screenshot 2023-07-08 at 7 54 42 PM](https://github.com/CARSSCenter/Admin/assets/124087207/2ca6ea34-15f2-4a35-a051-8d819dde8569)
+![Screenshot 2023-07-08 at 7 54 54 PM](https://github.com/CARSSCenter/Admin/assets/124087207/61a9472a-4a3a-453d-823e-fdf086b3b295)
+![Screenshot 2023-07-08 at 7 55 06 PM](https://github.com/CARSSCenter/Admin/assets/124087207/2d305c96-0506-4541-b727-fb0d5a2422db)
+![Screenshot 2023-07-08 at 7 55 16 PM](https://github.com/CARSSCenter/Admin/assets/124087207/b5b3cd55-55ae-4612-a31d-1d6b536fc433)
+![Screenshot 2023-07-08 at 7 55 26 PM](https://github.com/CARSSCenter/Admin/assets/124087207/8949578f-cf37-4c87-8040-f84c884529d2)
+![Screenshot 2023-07-08 at 7 55 35 PM](https://github.com/CARSSCenter/Admin/assets/124087207/00776d77-67f5-4726-9845-05da052e31d8)
+
+
 
 These preliminary scores show that all backbones performed similarly, with B and E slightly outperforming the others. Tail 3 significantly outperformed tail 2, with the serpentine strain relief decreasing scores. Fins improved scores for fabrication steps (tests 1 and 2) but was the most difficult to implant (test 4). Parts with a 100 °C base anneal (moderate curl) performed better than those with high temperature anneal (high curl) or no anneal (flat).
 
