@@ -15,7 +15,8 @@ CARSS is part of National Institute of Health (NIH) Human Open Research Neural E
 * Documentation releases
 * Demo system integration 
 
-![Updated Project Timeline](https://github.com/CARSSCenter/Admin/assets/6801113/92f39ded-f075-4750-86aa-8fcc4fafe735)
+![Updated Project Timeline](https://github.com/CARSSCenter/Admin/assets/6801113/1cf7e245-fc92-47b9-a55d-a227a9886a34)
+
 
 # Disclaimer
 The information included in this presentation is preliminary and subject to revision upon completion of the program.  No representation or warranty, express or implied, is provided in relation to the accuracy, correctness, completeness, or reliability of the information, opinions, or conclusions expressed herein. 
