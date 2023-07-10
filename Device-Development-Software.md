@@ -1,6 +1,6 @@
 This page lists the software needed to develop the CARSS device.
 
-### [IPG](https://github.com/CARSSCenter/Device/tree/edefff5ab703b55200bc8b3c62028d6704398ef8/IPG%20and%20Charger) and [Leads](https://github.com/CARSSCenter/Device/tree/edefff5ab703b55200bc8b3c62028d6704398ef8/Standard%20Leads) Mechanical Parts
+### [IPG Mechanical Design](https://github.com/CARSSCenter/Device/tree/edefff5ab703b55200bc8b3c62028d6704398ef8/IPG%20and%20Charger) and [Leads](https://github.com/CARSSCenter/Device/tree/edefff5ab703b55200bc8b3c62028d6704398ef8/Standard%20Leads) Mechanical Parts
 * [SolidWorks](https://www.solidworks.com/) was the program used to create the 3D models and associated 2D drawings for the mechanical parts of the IPG and Leads.
 
 ### [IPG PCBA](https://github.com/CARSSCenter/Device/tree/a67e36aa73eba30401760f6c96bd51526ec79914/IPG%20and%20Charger/IPG%20PCBA)
@@ -8,10 +8,10 @@ This page lists the software needed to develop the CARSS device.
 * For outside developers we recommend KiCad (https://www.kicad.org/), which is an open-source PCB design software. 
 * A script for converting Altium files into KiCad files can be found here: https://www.kicad.org/external-tools/altium2kicad/
 
-### [Branch Nerve Cuff](https://github.com/CARSSCenter/Admin/wiki/Branch-Nerve-Cuff)
+### [Branch Nerve Cuff](https://github.com/CARSSCenter/Admin/wiki/Branch-Nerve-Cuff) and [Temperature Sensor])https://github.com/CARSSCenter/Admin/wiki/Temperature-Sensor-Fabrication-Protocol)
 * Layout files and photolithography masks were designed using [AutoCad](https://www.autodesk.com/)
 * As an open-source alternative, DXF files may be opened and edited using [KLayout](https://www.klayout.de/), with some caveats
 * For more information about editing DXF files in KLayout, see their post here: https://www.klayout.de/dxf_format.html
 
 ### Polymer Microfabrication Resources
-* Substrates for [electrochemical sensing](https://github.com/CARSSCenter/Admin/wiki/Sensors) were designed and fabricated from thin-film Parylene C and platinum by the [USC PIE Foundry](https://piefoundry.usc.edu/).
+* Substrates for [electrochemical sensing](https://github.com/CARSSCenter/Admin/wiki/Sensors) were designed and fabricated from thin-film Parylene C and platinum by the [USC PIE Foundry](https://piefoundry.usc.edu/). Please contact piefoundry@usc.edu for more details
