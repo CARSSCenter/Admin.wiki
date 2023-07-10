@@ -4,3 +4,8 @@ This page lists the software needed to develop the CARSS device.
 * These files were generated using Altium Designer (https://www.altium.com/), a closed-source PCB design software. 
 * For outside developers we recommend KiCad (https://www.kicad.org/), which is an open-source PCB design software. 
 * A script for converting Altium files into KiCad files can be found here: https://www.kicad.org/external-tools/altium2kicad/
+
+### Branch Nerve Cuff
+* Layout files and photolithography masks were designed using AutoCad (SolidWorks?)
+* As an open-source alternative, DXF files may be opened and edited using [KLayout](https://www.klayout.de/), with some caveats
+* For more information about editing DXF files in KLayout, see their post here: https://www.klayout.de/dxf_format.html
