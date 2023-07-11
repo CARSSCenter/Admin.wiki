@@ -1,8 +1,8 @@
 # Printed Circuit Board Assembly
 
 
-# [IPG PCBA Overview](https://github.com/CARSSCenter/Device/tree/0e981f34990840e766f7336f9855b409c8f970de/IPG%20and%20Charger/IPG%20PCBA)
-This details the Printed Circuit Board contained inside the Implantable Pulse Generator (IPG). This PCB was designed for CARSS by [Medipace Inc.](https://www.medipaceinc.com/). Editable source files, generated using Altium, can be found in the [Source Files](https://github.com/CARSSCenter/Device/tree/7bf0c19e25e65964ce9a01e7ee5fdbf1b16ee8ef/IPG%20and%20Charger/IPG%20PCBA/Source%20Files%20(Altium)) folder.
+# [IPG PCBA Overview](https://github.com/CARSSCenter/Device/tree/main/IPG%20and%20Charger/IPG%20PCBA)
+This details the Printed Circuit Board contained inside the Implantable Pulse Generator (IPG). This PCB was designed for CARSS by [Medipace Inc.](https://www.medipaceinc.com/). Editable source files, generated using Altium, can be found in the [Source Files](https://github.com/CARSSCenter/Device/tree/main/IPG%20and%20Charger/IPG%20PCBA/Source%20Files%20(Altium)(Altium)) folder.
 
 # Schematic Design
 IPG PCBA is designed to regulate power and voltage and to perform communications, stimulation, and bio-sensing. Individual sections of the PCB are explained below.
@@ -94,4 +94,4 @@ The first revision of the PCBA has been taped out and assembled; testing is expe
 
 # Charger PCBA
 
-The PCBA for the external charger is still under development. Source files will be available here: [Charger PCBA](https://github.com/CARSSCenter/Device/tree/0e981f34990840e766f7336f9855b409c8f970de/IPG%20and%20Charger/Charger%20PCBA)
+The PCBA for the external charger is still under development. Source files will be available here: [Charger PCBA](https://github.com/CARSSCenter/Device/tree/main/IPG%20and%20Charger/Charger%20PCBA)
