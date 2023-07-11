@@ -136,11 +136,8 @@ Tail 1 not considered for final design
 2.2.3	Tail 3: U-turn
 * Prevents torque by adding more slack (service loop)
 
-![Cuff design 14](https://github.com/CARSSCenter/Admin/assets/124087207/2264e2ee-abd7-4cf4-a441-4931abcaefb2
+![Cuff design 14](https://github.com/CARSSCenter/Admin/assets/124087207/2264e2ee-abd7-4cf4-a441-4931abcaefb2)
 ![Cuff design 15](https://github.com/CARSSCenter/Admin/assets/124087207/2823a417-17d6-4052-8528-cb63c3dbbda1)
-)
-
-
    
 2.2.4	Optional Serpentine Strain Relief
 * Auxetic structure to allow stretching
