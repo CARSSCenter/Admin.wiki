@@ -14,7 +14,7 @@ The CARSS Center is currently evaluating multiple modalities for end-organ strai
 
 
 ### Catecholamines
-CARSS is developing electrochemical sensors to simultaneously monitor levels of the catecholamines serotonin, norepinephrine, and dopamine. The base of the sensors is a three electrode device fabricated from Parylene C and Platinum by USC's [PIE Foundry.](https://piefoundry.usc.edu/) Neurotransmitters are detected using cyclic voltammetry. Currently, multiple electrode coatings are being evaluated for sensitivity and longevity _in vivo_. The latest protocols and test results can be found [here on the CARSS GitHub](https://github.com/CARSSCenter/Device/tree/main/Chemical%20Sensors)
+CARSS is developing electrochemical sensors to simultaneously monitor levels of the catecholamines serotonin, norepinephrine, and dopamine. The base of the sensors is a three electrode device fabricated from Parylene C and Platinum by USC's [PIE Foundry.](https://piefoundry.usc.edu/) Neurotransmitters are detected using cyclic voltammetry. Currently, multiple electrode coatings are being evaluated for sensitivity and longevity _in vivo_. The latest protocols and test results can be found [here on the CARSS GitHub](https://github.com/CARSSCenter/Device/tree/main/Chemical%20Sensors).
 
 ![Screenshot 2023-07-06 at 6 36 00 PM](https://github.com/CARSSCenter/Admin/assets/124087207/a8168f02-18a4-46a5-ae26-7aa46051af6d)
 
