@@ -1,4 +1,4 @@
-Fabrication and testing of strain sensors for long term in-vivo use is ongoing. This page represents the current project status as of 17 June 2023. For CAD files and detailed protocols, please see the CARSS Center GitHub page here](https://github.com/CARSSCenter/Device/tree/main/Physical%20Sensors/Strain%20Sensor).
+Fabrication and testing of strain sensors for long term in-vivo use is ongoing. This page represents the current project status as of 17 June 2023. For CAD files and detailed protocols, please see the [CARSS Center GitHub page here](https://github.com/CARSSCenter/Device/tree/main/Physical%20Sensors/Strain%20Sensor).
 
 ## 1. Commercial capacitive strain sensor (EC100, Taiwan Alpha Company)
 
