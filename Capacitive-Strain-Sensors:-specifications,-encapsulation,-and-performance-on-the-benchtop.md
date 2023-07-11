@@ -1,8 +1,8 @@
-Fabrication and testing of strain sensors for long term in-vivo use is ongoing. This page represents the current project status as of 17 June 2023. For CAD files and detailed protocols, please see the CARSS Center GitHub page here: https://github.com/CARSSCenter/Device/tree/main/Physical%20Sensors/Strain%20Sensor
+Fabrication and testing of strain sensors for long term in-vivo use is ongoing. This page represents the current project status as of 17 June 2023. For CAD files and detailed protocols, please see the CARSS Center GitHub page here] (https://github.com/CARSSCenter/Device/tree/main/Physical%20Sensors/Strain%20Sensor).
 
 ## 1. Commercial capacitive strain sensor (EC100, Taiwan Alpha Company)
 
-To measure the motility at end organ, we selected a type of commercially available capacitive strain sensor made by Taiwan Alpha company. Purchase location: https://www.mouser.com/ProductDetail/Alpha-Taiwan/EC100-N-421-A01?qs=A6eO%252BMLsxmSLU5nXtf%2FWPg%3D%3D
+To measure the motility at end organ, we selected a type of commercially available capacitive strain sensor made by Taiwan Alpha company. [Purchase location here] (https://www.mouser.com/ProductDetail/Alpha-Taiwan/EC100-N-421-A01?qs=A6eO%252BMLsxmSLU5nXtf%2FWPg%3D%3D).
 
 ![Picture1](https://github.com/CARSSCenter/Admin/assets/6801113/2ffeccfa-592e-4f3a-9624-fb1277a39845)
 ![Picture2](https://github.com/CARSSCenter/Admin/assets/6801113/b341640a-8a87-46cf-99c4-82d290f251c3)
