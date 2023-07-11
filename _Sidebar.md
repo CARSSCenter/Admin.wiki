@@ -3,7 +3,7 @@
 * [Hardware](https://github.com/CARSSCenter/Admin/wiki/Hardware)
   * [IPG and External Chargers](https://github.com/CARSSCenter/Admin/wiki/IPG-and-External-Chargers)
      * [PCBA](https://github.com/CARSSCenter/Admin/wiki/PCBA)
-  * [Standard Leads](https://github.com/CARSSCenter/Admin/wiki/Leads)
+  * [Standard Leads](https://github.com/CARSSCenter/Admin/wiki/Standard-Leads)
   * [Branch Nerve Cuff](https://github.com/CARSSCenter/Admin/wiki/Branch-Nerve-Cuff)
     * [Fabrication and Thermoforming](https://github.com/CARSSCenter/Admin/wiki/Fabrication-of-the-Branch-Nerve-Cuff)
     * [Design Selection](https://github.com/CARSSCenter/Admin/wiki/Design-Selection-%E2%80%90-Branch-Nerve-Cuff)
