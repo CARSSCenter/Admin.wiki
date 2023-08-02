@@ -59,8 +59,22 @@ There are numerous mechanical designs which would meet the device requirements. 
 CAD files (3D model and 2D mask layout) are available in the [Design](https://github.com/CARSSCenter/Device/tree/main/Parylene%20Cuff%20Electrode/Design) folder.
 
 ### I-shaped (tilted, opposite) with u-turned tail
+Small Size: 
+![B3- sm](https://github.com/CARSSCenter/Admin/assets/51340714/79f34fa9-2a81-482d-8bbd-2cc7b8039cd2)
+![B3- sm tf](https://github.com/CARSSCenter/Admin/assets/51340714/8df37a89-f6eb-4110-99ee-2204dd59c06c)
+
+Large Size:
+![B3- lg](https://github.com/CARSSCenter/Admin/assets/51340714/4a9ebaec-25c5-46eb-8f19-3839d1fb4cd7)
+![B3- lg tf](https://github.com/CARSSCenter/Admin/assets/51340714/4fabd4bc-2c28-45a3-809a-5d03fc6ae8df)
 
 ### Full cuff with u-turned tail
+Small Size:
+![E3- sm](https://github.com/CARSSCenter/Admin/assets/51340714/2797842e-a3b0-4a79-ab6a-d6c3e3f812a6)
+![E3- sm tf](https://github.com/CARSSCenter/Admin/assets/51340714/749668d3-0153-495c-836e-68cc3ad58c23)
+
+Large Size:
+![E3- lg](https://github.com/CARSSCenter/Admin/assets/51340714/73b51d3a-45de-44e0-9d8d-9f9fdcfc77d1)
+![E3- lg tf](https://github.com/CARSSCenter/Admin/assets/51340714/9ce02064-fed3-4954-84a1-27d1c4ab28c1)
 
 ## Testing
 A battery of tests will be used to ensure the parts are working as designed on the benchtop and in vivo. Detailed testing plans will be developed in Y2, but the section below outlines the tests that will be included.
