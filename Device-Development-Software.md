@@ -1,9 +1,9 @@
 This page lists the software needed to develop the CARSS device.
 
-### [IPG Mechanical Design](https://github.com/CARSSCenter/Device/tree/main/IPG%20and%20Charger) and [Leads](https://github.com/CARSSCenter/Device/tree/main/Standard%20Leads) Mechanical Parts
+### [IPG Mechanical Design](https://github.com/CARSSCenter/OpenNerve/tree/main/IPG%20and%20Charger) and [Leads](https://github.com/CARSSCenter/OpenNerve/tree/main/Standard%20Leads) Mechanical Parts
 * [SolidWorks](https://www.solidworks.com/) was the program used to create the 3D models and associated 2D drawings for the mechanical parts of the IPG and Leads.
 
-### [IPG PCBA](https://github.com/CARSSCenter/Device/tree/main/IPG%20and%20Charger/IPG%20PCBA)
+### [IPG PCBA](https://github.com/CARSSCenter/OpenNerve/tree/main/IPG%20and%20Charger/IPG%20PCBA)
 * These files were generated using Altium Designer (https://www.altium.com/), a closed-source PCB design software. 
 * For outside developers we recommend KiCad (https://www.kicad.org/), which is an open-source PCB design software. 
 * A script for converting Altium files into KiCad files can be found here: https://www.kicad.org/external-tools/altium2kicad/
