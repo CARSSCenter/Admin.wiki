@@ -52,11 +52,11 @@ The minimum allowable trace width (to prevent overheating) was dictated by maxim
 The backbone material, Parylene C, is a thermoplastic polymer, allowing it to be thermoformed and permanently hold a 3D shape. Parylene C is also flexible, allowing it to be manually and temporarily flexed out of its formed shape. The microfabricated cuff electrode is thermoformed into a cuff shape matching the smallest diameter in the corresponding size range (i.e. 0.5 mm for small, 0.7 mm for large). After thermoforming, the cuff can be manually expanded to a larger size, then closes back to its original size when released. When expanded and placed on the nerve (with diameter greater than or equal to the cuff), the cuff closes until it contacts the nerve.
 
 ### Backbone and Cable Shape
-There are numerous mechanical designs which would meet the device requirements. Several experts in the field stated no preference on backbone and electrode shape for surgical, anatomical, or electrochemical considerations. To select a mechanical design, several designs were fabricated and tested to determine the best option for fabrication, surgical handling, and potential failure modes. A fabrication and simulated implantation protocol was used to select the best design ([design selection summary](https://github.com/CARSSCenter/Device/tree/main/Parylene%20Cuff%20Electrode/Design)).
+There are numerous mechanical designs which would meet the device requirements. Several experts in the field stated no preference on backbone and electrode shape for surgical, anatomical, or electrochemical considerations. To select a mechanical design, several designs were fabricated and tested to determine the best option for fabrication, surgical handling, and potential failure modes. A fabrication and simulated implantation protocol was used to select the best design ([design selection summary](https://github.com/CARSSCenter/OpenNerve/tree/main/Parylene%20Cuff%20Electrode/Design)).
 
 ## Final Designs
 
-CAD files (3D model and 2D mask layout) are available in the [Design](https://github.com/CARSSCenter/Device/tree/main/Parylene%20Cuff%20Electrode/Design) folder.
+CAD files (3D model and 2D mask layout) are available in the [Design](https://github.com/CARSSCenter/OpenNerve/tree/main/Parylene%20Cuff%20Electrode/Design) folder.
 
 ### I-shaped (tilted, opposite) with u-turned tail
 Small Size: 
