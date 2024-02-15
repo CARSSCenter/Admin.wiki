@@ -1,1 +1,1 @@
-Contains details on the hardware components of the CARSS neurostimulation system
+Contains details on the hardware components of the CARSS OpenNerve system.
