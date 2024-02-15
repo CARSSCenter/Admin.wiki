@@ -1,8 +1,8 @@
 # Printed Circuit Board Assembly
 
 
-# [IPG PCBA Overview](https://github.com/CARSSCenter/Device/tree/main/IPG%20and%20Charger/IPG%20PCBA)
-This details the Printed Circuit Board contained inside the Implantable Pulse Generator (IPG). This PCB was designed for CARSS by [Medipace Inc.](https://www.medipaceinc.com/). Editable source files, generated using Altium, can be found in the [Source Files](https://github.com/CARSSCenter/Device/tree/main/IPG%20and%20Charger/IPG%20PCBA/Source%20Files%20(Altium)(Altium)) folder.
+# [IPG PCBA Overview](https://github.com/CARSSCenter/OpenNerve/tree/main/IPG%20and%20Charger/IPG%20PCBA)
+This details the Printed Circuit Board contained inside the Implantable Pulse Generator (IPG). This PCB was designed for CARSS by [Medipace Inc.](https://www.medipaceinc.com/). Editable source files, generated using Altium, can be found in the [Source Files](https://github.com/CARSSCenter/OpenNerve/tree/main/IPG%20and%20Charger/IPG%20PCBA/Source%20Files%20(Altium)(Altium)) folder.
 
 # Schematic Design
 IPG PCBA is designed to regulate power and voltage and to perform communications, stimulation, and bio-sensing. Individual sections of the PCB are explained below.
@@ -11,24 +11,24 @@ IPG PCBA is designed to regulate power and voltage and to perform communications
 ### Wireless power transfer and voltage regulation 
 The IPG PCB receives the power inductively through a coil operating between 100 - 200 kHz. The same inductive link can also be used for data transfer to control the charging process. The received voltage is rectified, protected against overvoltage, and converted to 5V by U503 for battery charging. The battery voltage can be further up-converted by a LTC3130IUDC-1 buck-boost converter (U503).
 
-![Schematic coil 1](https://github.com/CARSSCenter/Device/assets/124087207/ef10f11f-e385-4414-a927-ce2ece78609a)
+![Schematic coil 1](https://github.com/CARSSCenter/OpenNerve/assets/124087207/ef10f11f-e385-4414-a927-ce2ece78609a)
 
-![Schematic coil 2](https://github.com/CARSSCenter/Device/assets/124087207/2cd2e186-c4a7-41e0-af02-e9f8b1496d88)
+![Schematic coil 2](https://github.com/CARSSCenter/OpenNerve/assets/124087207/2cd2e186-c4a7-41e0-af02-e9f8b1496d88)
 
 ### Battery charging
 The 5V from U503 feeds into two LTC4065LEDC battery charging ICs (U2 and U4) that can be programmed using signals CHG_RATE1 and CHG_RATE2 from the MCU. Each of the two battery cells has its own charging circuit and overvoltage protection circuit, while the charge rate setting applies to both cells. Charging is continuously monitored by the MCU for increased safety.
 
-![Schematic charge controllers and protection](https://github.com/CARSSCenter/Device/assets/124087207/4413e3c5-6e94-455f-9812-e18d07c5f585)
+![Schematic charge controllers and protection](https://github.com/CARSSCenter/OpenNerve/assets/124087207/4413e3c5-6e94-455f-9812-e18d07c5f585)
 
 ### Digital and analog voltage generation
 The buffered battery voltages are used to generate three separate 3.3V rails using three independent AP7354D low dropout regulators. The digital supply, DVDD, supplies power to the MCU and BLE circuitry. The stimulation supply, VDDS, supplies voltage to low-voltage components in the stimulation and impedance sensing circuitry. The analog supply, VDDA, supplies voltage to the ECG and EMG circuits.
 
-![Schematic DVDD Supply](https://github.com/CARSSCenter/Device/assets/124087207/f64806b2-8fb9-4fe3-add8-a6028bd0014d)
+![Schematic DVDD Supply](https://github.com/CARSSCenter/OpenNerve/assets/124087207/f64806b2-8fb9-4fe3-add8-a6028bd0014d)
 
 ### Thermistor sensing
 The thermistor is used to monitor the temperature inside the IPG during its use.
 
-![Schematic thermistor](https://github.com/CARSSCenter/Device/assets/124087207/d248265e-89db-4ccd-aab7-607ae280ac15)
+![Schematic thermistor](https://github.com/CARSSCenter/OpenNerve/assets/124087207/d248265e-89db-4ccd-aab7-607ae280ac15)
 
 
 ### Magnetic Sensor
@@ -37,12 +37,12 @@ A magnetic sensor BD020 (U8) can be used by a patient or a physician to manage t
     Reset (12-20 sec): IPG reboots
     Shutdown (24-40 sec): IPG goes into a very low power mode for long-term storage
 
-![Schematic battery and mag switch](https://github.com/CARSSCenter/Device/assets/124087207/14a5a014-28d1-4be4-9a27-b2ebab15788c)
+![Schematic battery and mag switch](https://github.com/CARSSCenter/OpenNerve/assets/124087207/14a5a014-28d1-4be4-9a27-b2ebab15788c)
 
 ## MCU
 The IPG is controlled by an STM32U585 MCU (U17) microcontroller. This MCU is connected via SPI to an external FRAM unit CY15B108QN (U9) with additional 8MB of RAM.
 
-![Schematic MCU](https://github.com/CARSSCenter/Device/assets/124087207/7c02ed16-de20-47cb-ac93-a9c6361f55d4)
+![Schematic MCU](https://github.com/CARSSCenter/OpenNerve/assets/124087207/7c02ed16-de20-47cb-ac93-a9c6361f55d4)
 
 
 ## Stimulation
@@ -55,26 +55,26 @@ For safety, each stimulation output channel includes the TVS diodes to limit out
 
 The maximal current output is 5mA with the voltage compliance of 9.5V.
 
-![Schematic stim](https://github.com/CARSSCenter/Device/assets/124087207/22a916fd-4c9a-49e3-98ea-420cca3f6e28)
-![Schematic pulse guard](https://github.com/CARSSCenter/Device/blob/7bf0c19e25e65964ce9a01e7ee5fdbf1b16ee8ef/IPG%20and%20Charger/IPG%20PCBA/images/Schematic%20pulse%20guard.png)
-![Schematic HV](https://github.com/CARSSCenter/Device/assets/124087207/88dd2c94-83ed-400c-89ba-b9c20d6aee52)
+![Schematic stim](https://github.com/CARSSCenter/OpenNerve/assets/124087207/22a916fd-4c9a-49e3-98ea-420cca3f6e28)
+![Schematic pulse guard](https://github.com/CARSSCenter/OpenNerve/blob/7bf0c19e25e65964ce9a01e7ee5fdbf1b16ee8ef/IPG%20and%20Charger/IPG%20PCBA/images/Schematic%20pulse%20guard.png)
+![Schematic HV](https://github.com/CARSSCenter/OpenNerve/assets/124087207/88dd2c94-83ed-400c-89ba-b9c20d6aee52)
 
 
 ## Impedance Monitoring
 Impedance measurement is accomplished by first sending the voltage produced by stimulation through a 10M / 2M voltage divider, then through a mux and buffer before being shown to ADC pins on the MCU. Impedance can be measured either differentially between any two electrodes or an electrode and the IPG enclosure. It can also be measured between an electrode / the IPG enclosure and the internal PCB ground. 
 
-![Schematic impedance](https://github.com/CARSSCenter/Device/assets/124087207/741542bf-88e8-4bec-b904-b78cb18b7f38)
+![Schematic impedance](https://github.com/CARSSCenter/OpenNerve/assets/124087207/741542bf-88e8-4bec-b904-b78cb18b7f38)
 
 
 ## ECG and EMG Sensing
 Sensing ECG or EMG signal is achieved using a second mux to attach one of the electrodes to one of two AD8233 biopotential filter / amplifiers, tuned to different bandwidths most appropriate for the signal under consideration. To measure one of these signals, each of the four electrodes can be connected to one of the two biopotential amplifiers using multiplexer U31.
 
-![Schematic ECG EGG](https://github.com/CARSSCenter/Device/assets/124087207/eb8a3393-b68b-46da-acd5-cf169404eb54)
+![Schematic ECG EGG](https://github.com/CARSSCenter/OpenNerve/assets/124087207/eb8a3393-b68b-46da-acd5-cf169404eb54)
 
 
 ## Bluetooth Low Energy (BLE)
 BLE communication uses a secondary Nordic NRF52810 MCU (U91) which communicates with the main MCU through a UART interface. The BLE MCU outputs a 50 Ohm-impedance RF signal connected to an antenna in the IPG header.
-![Schematic BLE](https://github.com/CARSSCenter/Device/assets/124087207/818ca3ba-6066-4681-904f-89de49034737)
+![Schematic BLE](https://github.com/CARSSCenter/OpenNerve/assets/124087207/818ca3ba-6066-4681-904f-89de49034737)
 
 ## Neurotransmitter and pH sensing
 Circuitry for neurotransmitter and pH sensing is still under development
@@ -83,15 +83,15 @@ Circuitry for neurotransmitter and pH sensing is still under development
 Circuitry for temperature and strain sensing is still under development
 
 # Layout
-The layout for this PCB was performed in Altium Designer. Source files can be found here: [IPG PCBA Source Files](https://github.com/CARSSCenter/Device/tree/7bf0c19e25e65964ce9a01e7ee5fdbf1b16ee8ef/IPG%20and%20Charger/IPG%20PCBA/Source%20Files%20(Altium))
+The layout for this PCB was performed in Altium Designer. Source files can be found here: [IPG PCBA Source Files](https://github.com/CARSSCenter/OpenNerve/tree/7bf0c19e25e65964ce9a01e7ee5fdbf1b16ee8ef/IPG%20and%20Charger/IPG%20PCBA/Source%20Files%20(Altium))
 
-![Layout](https://github.com/CARSSCenter/Device/blob/02b76c0a0388fe70e5a2d1c358896b19a8bc342e/IPG%20and%20Charger/IPG%20PCBA/images/Layout%20screenshot.png)
+![Layout](https://github.com/CARSSCenter/OpenNerve/blob/02b76c0a0388fe70e5a2d1c358896b19a8bc342e/IPG%20and%20Charger/IPG%20PCBA/images/Layout%20screenshot.png)
 
 # Status and updates
 ## 29 June 2023
 The first revision of the PCBA has been taped out and assembled; testing is expected to be finished by the end of 2023.
-![Test Board rev1](https://github.com/CARSSCenter/Device/assets/124087207/5d264da4-7320-4ac3-8b8e-37be243782f6)
+![Test Board rev1](https://github.com/CARSSCenter/OpenNerve/assets/124087207/5d264da4-7320-4ac3-8b8e-37be243782f6)
 
 # Charger PCBA
 
-The PCBA for the external charger is still under development. Source files will be available here: [Charger PCBA](https://github.com/CARSSCenter/Device/tree/main/IPG%20and%20Charger/Charger%20PCBA)
+The PCBA for the external charger is still under development. Source files will be available here: [Charger PCBA](https://github.com/CARSSCenter/OpenNerve/tree/main/IPG%20and%20Charger/Charger%20PCBA)
