@@ -1,1 +1,1 @@
-This page will contain information regarding the firmware/embedded programs used in the CARSS neurostimulator system.
+This page will contain information regarding the firmware/embedded programs used in the CARSS OpenNerve system.
