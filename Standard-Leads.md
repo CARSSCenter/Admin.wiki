@@ -1,5 +1,5 @@
 # Sensing and Stimulation Leads
-The CARSS Center is developing a set of standard leads for stimulation and sensing based on clinically-proven designs. Lead manufacturing and testing is performed by [Med-Ally LLC](https://med-ally.com/). All design files and protocols related to these leads can be found [here](https://github.com/CARSSCenter/Device/tree/main/Standard%20Leads) at the CARSS Center GitHub.
+The CARSS Center is developing a set of standard leads for stimulation and sensing based on clinically-proven designs. Lead manufacturing and testing is performed by [Med-Ally LLC](https://med-ally.com/). All design files and protocols related to these leads can be found [here](https://github.com/CARSSCenter/OpenNerve/tree/main/Standard%20Leads) at the CARSS Center GitHub.
 
 ### Large Cuff Electrode
 This lead is designed to interface with the cervical vagus nerve or other peripheral nerves with diameters between 1 and 3.5 mm. It contains two radial platinum-iridium electrodes 1mm wide with 6mm spacing, embedded in a silicone cuff.
