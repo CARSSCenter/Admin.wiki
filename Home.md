@@ -1,13 +1,13 @@
-Welcome to the [Center for Autonomic Nerve Recording and Stimulation Systems](https://sites.usc.edu/carss/) Center wiki! This wiki will serve as a guide to the technology developed at the CARSS Center and to develop your own derivative protocols, as well as guides for testing protocols and fixtures. Hardware design files, software, firmware, and technical reports can be found in the associated [CARSS Github Device repository](https://github.com/CARSSCenter/Device), the [Admin Repository](https://github.com/CARSSCenter/Admin) is for further announcements and project developments, and the [Discussions Forum](https://github.com/CARSSCenter/Admin/discussions) is a place for you to voice your questions and opinions, and engage in an active conversation with the CARSS and broader relevant device community.
+Welcome to the [Center for Autonomic Nerve Recording and Stimulation Systems](https://sites.usc.edu/carss/) Center wiki! This wiki will serve as a guide to the technology developed at the CARSS Center and to develop your own derivative protocols, as well as guides for testing protocols and fixtures. Hardware design files, software, firmware, and technical reports can be found in the associated [CARSS Github OpenNerve repository](https://github.com/CARSSCenter/OpenNerve), the [Admin Repository](https://github.com/CARSSCenter/Admin) is for further announcements and project developments, and the [Discussions Forum](https://github.com/CARSSCenter/Admin/discussions) is a place for you to voice your questions and opinions, and engage in an active conversation with the CARSS and broader relevant device community.
 
 ## Introduction to CARSS
-CARSS is part of National Institute of Health (NIH) Human Open Research Neural Engineering Technologies (HORNET) initiative for open-architecture, open-source implantable neuromodulation system. We are a collaborative team from the University of Southern California (USC, Los Angeles, CA), Medipace Inc. (Pasadena, CA), and Med-Ally LLC (Goose Creek, SC) seeking to make implantable devices targeting the peripheral nervous system accessible and affordable through sustainable open-source efforts.
+CARSS is part of the National Institute of Health (NIH)'s Human Open Research Neural Engineering Technologies (HORNET) initiative for open-architecture, open-source implantable neuromodulation systems. The OpenNerve platform is our first such device in development. We are a collaborative team from the University of Southern California (USC, Los Angeles, CA), Medipace Inc. (Pasadena, CA), and Med-Ally LLC (Goose Creek, SC). The team fully supports the open-architecture, open-source goals of CARSS and the two industry members provide a path for sustainability of access to developed technology after the conclusion of the CARSS program.
 
 ## Project Plan
 ### Year 1
 * The CARSS center launch
 * The website, wiki, and repository published
-* First designs and integration blueprints
+* First OpenNerve designs and integration blueprints
 ### Year 2
 * NEST module testing
 * Full integration blueprints
