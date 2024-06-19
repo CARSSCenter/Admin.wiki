@@ -2,7 +2,7 @@
 
 CARSS is developing an implantable pulse generator (IPG) with an associated charging device. The OpenNerve IPG will perform current-based neuromodulation, measure impedance, monitor electronic biosignals, and interface with chemical and physical sensors. Details on the electrical and mechanical design of the IPG can be found in this[OpenNerve IPG Specs](https://github.com/user-attachments/files/15904301/OpenNerve.IPG.flyer.v1.2.pdf) flyer, and detailed design documentation can be accessed on the CARSS GitHub through the links below.
 
-![IPG](https://github.com/CARSSCenter/Admin/assets/124087207/24bd683f-91d3-4d05-bb60-86b7d6db2ed1)
+![IPG](https://github.com/CARSSCenter/Admin/assets/124087207/c51620ff-7488-4b25-8009-7b7d5313ee7f)
 
 ### [Mechanical Design Documents](https://github.com/CARSSCenter/OpenNerve/tree/main/IPG%20and%20Charger/Mechanical%20Design%20-%20IPG%20and%20Charger)
 
@@ -12,8 +12,7 @@ CARSS is developing an implantable pulse generator (IPG) with an associated char
 
 The IPG's electronics are designed to enable bioelectronic medicine applications. Bipolar stimulation is capable from up to 8 contacts, and built-in analog front ends are configured to record electrocardiogram (ECG), electromyogram (EMG), and gastric electrical signals (EGG).
 
-![Stim parameters](https://github.com/CARSSCenter/Admin/assets/124087207/585db876-cae7-4493-af43-7063b5873717)
-![AFEs](https://github.com/CARSSCenter/Admin/assets/124087207/a6ad6e4f-8178-44be-b286-300b83e8348b)
+![Spec Tables](https://github.com/CARSSCenter/Admin/assets/124087207/1d4658b9-86de-4657-8dd7-8271ca0f228d)
 
 ### Firmware and Software
 Still under development
