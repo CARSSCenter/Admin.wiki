@@ -30,7 +30,7 @@ Characterization of the custom-made strain sensor: Through the tensile tests, we
 ![Strain4](https://github.com/CARSSCenter/Admin/assets/124087207/71c25168-9b45-42da-b5d3-0e26d44937c0)
 
 
-Encapsulation test: To evaluate the sensor’s encapsulation quality, we built two benchtop test setups for thermally accelerated aging tests. The first setup applies cyclic stretching to the strain sensor within a heated phosphate-buffered solution (PBS), allowing us to monitor changes in capacitance as the sensor degrades over time. The second setup includes a bladder phatom where the sensor is bonded to the surface. The sensor’s capacitance changes as the phantom is inflated or deflated, which mimics the urine accumulation and release in the real bladder.
+Encapsulation test: To evaluate the sensor’s encapsulation quality, we built two benchtop test setups for thermally accelerated aging tests. The first setup applies cyclic stretching to the strain sensor within a heated phosphate-buffered solution (PBS), allowing us to monitor changes in capacitance as the sensor degrades over time. The second setup includes a bladder phatom where the sensor is bonded to the surface. The sensor’s capacitance changes as the phantom is inflated or deflated, which mimics the urine accumulation and release in the real bladder. [CAD files for the bladder sensor are available on GitHub here](https://github.com/CARSSCenter/OpenNerve/tree/main/Physical%20Sensors/Bladder%20Ellipsoid_mold_v1).
 ![Strain5](https://github.com/CARSSCenter/Admin/assets/124087207/9e561126-0e14-44b5-9123-eb90c245fe11)
 ![Strain6](https://github.com/CARSSCenter/Admin/assets/124087207/d52de960-539d-4464-97bb-1564ea0186ca)
 
