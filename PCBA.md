@@ -11,27 +11,19 @@ IPG PCBA is designed to regulate power and voltage and to perform communications
 
 ## Power Regulation
 ### Wireless power transfer and voltage regulation 
-The IPG PCB receives the power inductively through a coil operating between 100 - 200 kHz. The same inductive link can also be used for data transfer to control the charging process. The received voltage is rectified, protected against overvoltage, and converted to 5V by U503 for battery charging. The battery voltage can be further up-converted by a LTC3130IUDC-1 buck-boost converter (U503).
+The IPG PCB receives the power inductively through a coil operating between 100 - 200 kHz. The same inductive link can also be used for data transfer to control the charging process. The received voltage is rectified, protected against overvoltage, and converted to 5V by U503 for battery charging. The battery voltage can be further up-converted by a LTC3130IUDC-1 buck-boost converter (U503). The thermistor is used to monitor the temperature inside the IPG during its use.
 
-![Schematic coil 1](https://github.com/CARSSCenter/OpenNerve/assets/124087207/ef10f11f-e385-4414-a927-ce2ece78609a)
-
-![Schematic coil 2](https://github.com/CARSSCenter/OpenNerve/assets/124087207/2cd2e186-c4a7-41e0-af02-e9f8b1496d88)
+<img width="1200" alt="Screenshot 2024-06-19 at 4 10 56 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/2e00c6b5-20e8-42a8-b432-b08be119c9a5">
 
 ### Battery charging
 The 5V from U503 feeds into two LTC4065LEDC battery charging ICs (U2 and U4) that can be programmed using signals CHG_RATE1 and CHG_RATE2 from the MCU. Each of the two battery cells has its own charging circuit and overvoltage protection circuit, while the charge rate setting applies to both cells. Charging is continuously monitored by the MCU for increased safety.
 
-![Schematic charge controllers and protection](https://github.com/CARSSCenter/OpenNerve/assets/124087207/4413e3c5-6e94-455f-9812-e18d07c5f585)
+<img width="1104" alt="Screenshot 2024-06-19 at 4 12 12 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/cc490d58-b115-4f4e-a6a0-21e4da2f9381">
 
 ### Digital and analog voltage generation
 The buffered battery voltages are used to generate three separate 3.3V rails using three independent AP7354D low dropout regulators. The digital supply, DVDD, supplies power to the MCU and BLE circuitry. The stimulation supply, VDDS, supplies voltage to low-voltage components in the stimulation and impedance sensing circuitry. The analog supply, VDDA, supplies voltage to the ECG and EMG circuits.
 
-![Schematic DVDD Supply](https://github.com/CARSSCenter/OpenNerve/assets/124087207/f64806b2-8fb9-4fe3-add8-a6028bd0014d)
-
-### Thermistor sensing
-The thermistor is used to monitor the temperature inside the IPG during its use.
-
-![Schematic thermistor](https://github.com/CARSSCenter/OpenNerve/assets/124087207/d248265e-89db-4ccd-aab7-607ae280ac15)
-
+<img width="1099" alt="Screenshot 2024-06-19 at 4 13 26 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/63740f66-1d87-4741-901b-f361c18650bf">
 
 ### Magnetic Sensor
 A magnetic sensor BD020 (U8) can be used by a patient or a physician to manage the power state of the IPG. The sensor functionality depends on firmware (see firmware documentation for details). The sensor can trigger three power states, depending on the duration of magnet contact with the skin above the IPG:
@@ -39,13 +31,12 @@ A magnetic sensor BD020 (U8) can be used by a patient or a physician to manage t
     Reset (12-20 sec): IPG reboots
     Shutdown (24-40 sec): IPG goes into a very low power mode for long-term storage
 
-![Schematic battery and mag switch](https://github.com/CARSSCenter/OpenNerve/assets/124087207/14a5a014-28d1-4be4-9a27-b2ebab15788c)
+<img width="895" alt="Screenshot 2024-06-19 at 4 14 01 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/0bcc1456-c332-4876-a7cf-3954ebafff46">
 
 ## MCU
 The IPG is controlled by an STM32U585 MCU (U17) microcontroller. This MCU is connected via SPI to an external FRAM unit CY15B108QN (U9) with additional 8MB of RAM.
 
-![Schematic MCU](https://github.com/CARSSCenter/OpenNerve/assets/124087207/7c02ed16-de20-47cb-ac93-a9c6361f55d4)
-
+<img width="933" alt="Screenshot 2024-06-19 at 4 15 11 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/a4ab61a5-1814-46c6-ac83-08376234ca31">
 
 ## Stimulation
 Current-controlled stimulation is achieved by first generating an analog voltage between 0 and 3.3V using a DAC80502 digital-to-analog (DAC) converter (U301). This DAC has two programmable outputs, and either can regulate the stimulation current. A Pulse Guard circuit is used to time the presentation of one of the two voltages to the current generation circuitry via digital signals from the microcontroller. When selected, the voltage is fed into an op-amp based current source to convert it to a current I = V_DAC / 1k with a headroom of 3.3V. This current is fed into one or more of 4stimulation channels, which multiplies the current by a factor of 25 using a current mirror and raises the voltage headroom to a value generated by the High Voltage supply, which can be modified using the I2C-programmable potentiometer (U13).
@@ -57,9 +48,8 @@ For safety, each stimulation output channel includes the TVS diodes to limit out
 
 The maximal current output is 5mA with the voltage compliance of 9.5V.
 
-![Schematic stim](https://github.com/CARSSCenter/OpenNerve/assets/124087207/22a916fd-4c9a-49e3-98ea-420cca3f6e28)
-![Schematic pulse guard](https://github.com/CARSSCenter/OpenNerve/blob/7bf0c19e25e65964ce9a01e7ee5fdbf1b16ee8ef/IPG%20and%20Charger/IPG%20PCBA/images/Schematic%20pulse%20guard.png)
-![Schematic HV](https://github.com/CARSSCenter/OpenNerve/assets/124087207/88dd2c94-83ed-400c-89ba-b9c20d6aee52)
+
+<img width="914" alt="Screenshot 2024-06-19 at 4 16 02 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/d8af6f3f-01ba-4637-8406-4fa4e1dc4899">
 
 
 ## Impedance Monitoring
