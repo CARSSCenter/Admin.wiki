@@ -11,38 +11,37 @@ IPG PCBA is designed to regulate power and voltage and to perform communications
 
 ## Power Regulation
 ### Wireless power transfer and voltage regulation 
-The IPG PCB receives the power inductively through a coil operating between 100 - 200 kHz. The same inductive link can also be used for data transfer to control the charging process. The received voltage is rectified, protected against overvoltage, and converted to 5V by U503 for battery charging. The battery voltage can be further up-converted by a LTC3130IUDC-1 buck-boost converter (U503). The thermistor is used to monitor the temperature inside the IPG during its use.
+The IPG PCB receives the power inductively through a coil operating between 100 - 200 kHz. The same inductive link can also be used for data transfer to control the charging process. The received voltage is rectified, protected against overvoltage, and converted to 5V for battery charging. The battery voltage can be further up-converted by a LTC3130IUDC-1 buck-boost converter. The thermistor is used to monitor the temperature inside the IPG during its use.
 
 <img width="1200" alt="Screenshot 2024-06-19 at 4 10 56 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/2e00c6b5-20e8-42a8-b432-b08be119c9a5">
 
 ### Battery charging
-The 5V from U503 feeds into two LTC4065LEDC battery charging ICs (U2 and U4) that can be programmed using signals CHG_RATE1 and CHG_RATE2 from the MCU. Each of the two battery cells has its own charging circuit and overvoltage protection circuit, while the charge rate setting applies to both cells. Charging is continuously monitored by the MCU for increased safety.
+The 5V feeds into two LTC4065LEDC battery charging ICs that can be programmed using signals CHG_RATE1 and CHG_RATE2 from the MCU. Each of the two battery cells has its own charging circuit and overvoltage protection circuit, while the charge rate setting applies to both cells. Charging is continuously monitored by the MCU for increased safety.
 
 <img width="1104" alt="Screenshot 2024-06-19 at 4 12 12 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/cc490d58-b115-4f4e-a6a0-21e4da2f9381">
 
 ### Digital and analog voltage generation
-The buffered battery voltages are used to generate three separate 3.3V rails using three independent AP7354D low dropout regulators. The digital supply, DVDD, supplies power to the MCU and BLE circuitry. The stimulation supply, VDDS, supplies voltage to low-voltage components in the stimulation and impedance sensing circuitry. The analog supply, VDDA, supplies voltage to the ECG and EMG circuits.
+The buffered battery voltages are used to generate three separate 3.3V rails using three independent AP7354D low dropout regulators. The digital supply, DVDD, supplies power to the MCU and BLE circuitry. The stimulation supply, VDDS, supplies voltage to low-voltage components in the stimulation and impedance sensing circuitry. The analog supply, VDDA, supplies voltage to the ECG and EMG circuits. A high voltage power converter boosts the battery voltage to 9.5V to provide headroom for stimulation.
 
 <img width="1099" alt="Screenshot 2024-06-19 at 4 13 26 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/63740f66-1d87-4741-901b-f361c18650bf">
 
 ### Magnetic Sensor
-A magnetic sensor BD020 (U8) can be used by a patient or a physician to manage the power state of the IPG. The sensor functionality depends on firmware (see firmware documentation for details). The sensor can trigger three power states, depending on the duration of magnet contact with the skin above the IPG:
-    Wakeup (1-6 sec): IPG wakes up from the shutdown state
-    Reset (12-20 sec): IPG reboots
-    Shutdown (24-40 sec): IPG goes into a very low power mode for long-term storage
+A magnetic sensor can be used by a patient or a physician to manage the power state of the IPG. The sensor functionality depends on firmware (see firmware documentation for details). The sensor can trigger three power states, depending on the duration of magnet contact with the skin above the IPG:
+* Wakeup (1-6 sec): IPG wakes up from the shutdown state
+* Reset (12-20 sec): IPG reboots
+* Shutdown (24-40 sec): IPG goes into a very low power mode for long-term storage
 
 <img width="895" alt="Screenshot 2024-06-19 at 4 14 01 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/0bcc1456-c332-4876-a7cf-3954ebafff46">
 
 ## MCU
-The IPG is controlled by an STM32U585 MCU (U17) microcontroller. This MCU is connected via SPI to an external FRAM unit CY15B108QN (U9) with additional 8MB of RAM. BLE communication uses a secondary Nordic NRF52810 MCU (U91) which communicates with the main MCU through a UART interface. The BLE MCU outputs a 50 Ohm-impedance RF signal connected to an antenna in the IPG header.
+The IPG is controlled by an STM32U585 MCU microcontroller. This MCU is connected via SPI to an external FRAM unit CY15B108QN with additional 8MB of RAM. BLE communication uses a secondary Nordic NRF52810 MCU which communicates with the main MCU through a UART interface. The BLE MCU outputs a 50 Ohm-impedance RF signal connected to an antenna in the IPG header.
 
 <img width="933" alt="Screenshot 2024-06-19 at 4 15 11 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/a4ab61a5-1814-46c6-ac83-08376234ca31">
 
 ## Stimulation
-Current-controlled stimulation is achieved by first generating an analog voltage between 0 and 3.3V using a DAC80502 digital-to-analog (DAC) converter (U301). This DAC has two programmable outputs, and either can regulate the stimulation current. A Pulse Guard circuit is used to time the presentation of one of the two voltages to the current generation circuitry via digital signals from the microcontroller. When selected, the voltage is fed into an op-amp based current source to convert it to a current I = V_DAC / 1k with a headroom of 3.3V. This current is fed into one or more of 4stimulation channels, which multiplies the current by a factor of 25 using a current mirror and raises the voltage headroom to a value generated by the High Voltage supply, which can be modified using the I2C-programmable potentiometer (U13).
+Current-controlled stimulation is achieved by first generating an analog voltage between 0 and 3.3V using a DAC80502 digital-to-analog converter (DAC). This DAC has two programmable outputs, and either can regulate the stimulation current. A Pulse Guard circuit is used to time the presentation of one of the two voltages to the current generation circuitry via digital signals from the microcontroller. When selected, the voltage is fed into an op-amp based current source to convert it to a current I = V_DAC / 1k with a headroom of 3.3V. This current is fed into one or more of 4 stimulation channels, which multiplies the current by a factor of 25 using a current mirror and raises the voltage headroom to a value generated by the High Voltage supply, which can be modified using the I2C-programmable potentiometer (U13).
 
-There is support for 4 electrodes on this version of the PCB (more electrodes will be supported in the future). To apply anodic 
-stimulation to an electrode, digital signals from the MCU need to pass through 25x current mirror, op-amp based current sources (SRC1-SRC4), and the multiplexer (U30). For cathodic stimulation, the signals need to pass though the current sinks (SNK1-SNK4). The IPG enclosure can be used as a current sink (SNK17). Connections between the current sinks and ground may be used for charge balancing after each stimulation pulse.
+There is support for 8 electrodes on this version of the PCB. To apply anodic stimulation to an electrode, digital signals from the MCU need to pass through 25x current mirror, op-amp based current sources (SRC1-SRC8), and the multiplexer. For cathodic stimulation, the signals need to pass though the current sinks (SNK1-SNK8). The IPG enclosure can be used as a current sink (SNK17). Connections between the current sinks and ground may be used for charge balancing after each stimulation pulse.
 
 For safety, each stimulation output channel includes the TVS diodes to limit output voltage to +/- 9.5V, as well as a 680pF capacitor for low-pass filtering to protect from high-frequency voltage spikes. Each output channel also includes a 10uF DC block capacitor to prevent passage of DC current to the electrode.
 
@@ -51,12 +50,12 @@ The maximal current output is 5mA with the voltage compliance of 9.5V.
 <img width="914" alt="Screenshot 2024-06-19 at 4 16 02 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/d8af6f3f-01ba-4637-8406-4fa4e1dc4899">
 
 ## Impedance Monitoring
-Impedance measurement is accomplished by first sending the voltage produced by stimulation through a 10M / 2M voltage divider, then through a mux and buffer before being shown to ADC pins on the MCU. Impedance can be measured either differentially between any two electrodes or an electrode and the IPG enclosure. It can also be measured between an electrode / the IPG enclosure and the internal PCB ground. 
+Impedance is measured differentially; it can be measured between any two electrodes, an electrode and the IPG enclosure, or an electrode and the internal PCB ground. 
 
 <img width="1127" alt="Screenshot 2024-06-19 at 4 17 49 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/5d4cd521-22a5-4df6-b31a-d31b7908b7f7">
 
 ## ECG and EMG Sensing
-Sensing ECG or EMG signal is achieved using a second mux to attach one of the electrodes to one of two AD8233 biopotential filter / amplifiers, tuned to different bandwidths most appropriate for the signal under consideration. To measure one of these signals, each of the four electrodes can be connected to one of the two biopotential amplifiers using multiplexer U31.
+ECG and EMG are detected using four analog front end circuits. Two ECG circuits, each based on the AD8233A amplifier, are tuned for either measuring heart rate or for extracting low frequency respiratory rate signals. For EMG, two channels exist based on the AD8232 amplifier.
 
 <img width="1126" alt="Screenshot 2024-06-19 at 4 18 18 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/0b6aba8c-f27c-4b68-afeb-acefc9aca908">
 
