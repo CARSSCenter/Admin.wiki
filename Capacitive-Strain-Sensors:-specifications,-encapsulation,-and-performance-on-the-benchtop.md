@@ -25,6 +25,7 @@ In this year, we switched from commercial strain sensors to custom-made strain s
  
 ### Significant Results 
 Characterization of the custom-made strain sensor: Through the tensile tests, we found the sensor with wrinkled parylene layer can be stretched up to 50% strain. The wrinkled parylene layer increased the gauge factor (GF) from 1 to 2, and the capacitance responses had minimal hysteresis. As for the silicone materials used in the sensor, we tested Ecoflex 0031 and Dragon Skin 10, and the Young’s modulus values (<25% strain) after forming wrinkled parylene are 240 kPa and 360 kPa, respectively. 
+
 ![Strain3](https://github.com/CARSSCenter/Admin/assets/124087207/6fc116e0-0356-4f53-8cf3-10870757be0f)
 ![Strain4](https://github.com/CARSSCenter/Admin/assets/124087207/71c25168-9b45-42da-b5d3-0e26d44937c0)
 
