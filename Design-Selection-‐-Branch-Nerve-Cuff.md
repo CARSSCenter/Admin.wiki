@@ -99,6 +99,5 @@ A battery of tests will be used to ensure the parts are working as designed on t
 * Electrochemical impedance spectroscopy (EIS): determine electrode impedance, device integrity
 * Cross talk: determine insulation integrity, defects
 
-### Accelerated Lifetime Testing
-* Saline with reactive oxygen species
-* Repeat visual and electrochemical testing
+### [Accelerated Lifetime Testing](https://github.com/CARSSCenter/OpenNerve/blob/main/Parylene%20Cuff%20Electrode/Testing/Lifetime%20Testing%20Protocol%20(Rev%201).pdf)
+The cuffs are currently undergoing accelerated lifetime testing. Tests involve soaking in phosphate-buffered saline (PBS) at 50C, for a 2.46x acceleration factor. During testing, electrodes are subject to continuous biphasic stimulation at 0.5mA, 1.5ms pulse width, 50Hz. See link above for the full testing protocol.
