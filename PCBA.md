@@ -34,7 +34,7 @@ A magnetic sensor BD020 (U8) can be used by a patient or a physician to manage t
 <img width="895" alt="Screenshot 2024-06-19 at 4 14 01 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/0bcc1456-c332-4876-a7cf-3954ebafff46">
 
 ## MCU
-The IPG is controlled by an STM32U585 MCU (U17) microcontroller. This MCU is connected via SPI to an external FRAM unit CY15B108QN (U9) with additional 8MB of RAM.
+The IPG is controlled by an STM32U585 MCU (U17) microcontroller. This MCU is connected via SPI to an external FRAM unit CY15B108QN (U9) with additional 8MB of RAM. BLE communication uses a secondary Nordic NRF52810 MCU (U91) which communicates with the main MCU through a UART interface. The BLE MCU outputs a 50 Ohm-impedance RF signal connected to an antenna in the IPG header.
 
 <img width="933" alt="Screenshot 2024-06-19 at 4 15 11 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/a4ab61a5-1814-46c6-ac83-08376234ca31">
 
@@ -48,40 +48,34 @@ For safety, each stimulation output channel includes the TVS diodes to limit out
 
 The maximal current output is 5mA with the voltage compliance of 9.5V.
 
-
 <img width="914" alt="Screenshot 2024-06-19 at 4 16 02 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/d8af6f3f-01ba-4637-8406-4fa4e1dc4899">
-
 
 ## Impedance Monitoring
 Impedance measurement is accomplished by first sending the voltage produced by stimulation through a 10M / 2M voltage divider, then through a mux and buffer before being shown to ADC pins on the MCU. Impedance can be measured either differentially between any two electrodes or an electrode and the IPG enclosure. It can also be measured between an electrode / the IPG enclosure and the internal PCB ground. 
 
-![Schematic impedance](https://github.com/CARSSCenter/OpenNerve/assets/124087207/741542bf-88e8-4bec-b904-b78cb18b7f38)
-
+<img width="1127" alt="Screenshot 2024-06-19 at 4 17 49 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/5d4cd521-22a5-4df6-b31a-d31b7908b7f7">
 
 ## ECG and EMG Sensing
 Sensing ECG or EMG signal is achieved using a second mux to attach one of the electrodes to one of two AD8233 biopotential filter / amplifiers, tuned to different bandwidths most appropriate for the signal under consideration. To measure one of these signals, each of the four electrodes can be connected to one of the two biopotential amplifiers using multiplexer U31.
 
-![Schematic ECG EGG](https://github.com/CARSSCenter/OpenNerve/assets/124087207/eb8a3393-b68b-46da-acd5-cf169404eb54)
+<img width="1126" alt="Screenshot 2024-06-19 at 4 18 18 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/0b6aba8c-f27c-4b68-afeb-acefc9aca908">
 
+## I2C Digital Interface
+External devices such as sensors can communicate with the IPG through an I2C interface accessible in the header. Intermittent power delivery is used to prevent a DC voltage from appearing on the lead.
 
-## Bluetooth Low Energy (BLE)
-BLE communication uses a secondary Nordic NRF52810 MCU (U91) which communicates with the main MCU through a UART interface. The BLE MCU outputs a 50 Ohm-impedance RF signal connected to an antenna in the IPG header.
-![Schematic BLE](https://github.com/CARSSCenter/OpenNerve/assets/124087207/818ca3ba-6066-4681-904f-89de49034737)
-
-## Neurotransmitter and pH sensing
-Circuitry for neurotransmitter and pH sensing is still under development
-
-## Physical Sensor Front End
-Circuitry for temperature and strain sensing is still under development
+<img width="1001" alt="Screenshot 2024-06-19 at 4 20 50 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/f72f18e4-ed67-4263-946f-f20846943b16">
 
 # Layout
 The layout for this PCB was performed in Altium Designer. Source files can be found here: [IPG PCBA Source Files](https://github.com/CARSSCenter/OpenNerve/tree/7bf0c19e25e65964ce9a01e7ee5fdbf1b16ee8ef/IPG%20and%20Charger/IPG%20PCBA/Source%20Files%20(Altium))
 
-![Layout](https://github.com/CARSSCenter/OpenNerve/blob/02b76c0a0388fe70e5a2d1c358896b19a8bc342e/IPG%20and%20Charger/IPG%20PCBA/images/Layout%20screenshot.png)
+<img width="692" alt="Screenshot 2024-06-19 at 4 22 25 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/fec318be-1b5c-4998-96cb-7a27308cb370">
 
 # Status and updates
+## 19 June 2024
+Successful testing of the Gen0 PCBA has been completed. A Gen 1 PCBA (described above) has been designed and is currently being manufactured.
+
 ## 29 June 2023
-The first revision of the PCBA has been taped out and assembled; testing is expected to be finished by the end of 2023.
+The first revision of the PCBA (Gen 0) has been taped out and assembled; testing is expected to be finished by the end of 2023.
 ![Test Board rev1](https://github.com/CARSSCenter/OpenNerve/assets/124087207/5d264da4-7320-4ac3-8b8e-37be243782f6)
 
 # Charger PCBA
