@@ -1,5 +1,5 @@
 * [Home](https://github.com/CARSSCenter/Admin/wiki)
-* [License: CC-BY-NC-4.0](https://github.com/CARSSCenter/Admin/wiki/License)
+* [License: CC-BY-4.0](https://github.com/CARSSCenter/Admin/wiki/License)
 * [Hardware](https://github.com/CARSSCenter/Admin/wiki/Hardware)
   * [IPG and External Chargers](https://github.com/CARSSCenter/Admin/wiki/IPG-and-External-Chargers)
      * [PCBA](https://github.com/CARSSCenter/Admin/wiki/PCBA)
