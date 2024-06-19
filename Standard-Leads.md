@@ -25,6 +25,6 @@ CARSS is also developing interconnects to allow multiple leads to connect to a s
 
 ![Splitter](https://github.com/CARSSCenter/Admin/assets/124087207/0d76907c-e0ba-49f3-aed3-e7065d2c5269)
 
-### [Mechanical Design Documents for SNS, EMG, ECG, and AMS Leads](https://github.com/CARSSCenter/Device/tree/main/Standard%20Leads)
+### [Mechanical Design Documents for SNS, EMG, ECG, and AMS Leads](https://github.com/CARSSCenter/OpenNerve/tree/main/Standard%20Leads%20(VNS%2C%20SNS%2C%20ECG%2C%20EMG%2C%20AMS))
 * Mechanical Component Specifications
 * Assembly Specifications
