@@ -40,9 +40,13 @@ We applied 25% cyclic strain on a virgin sensor and a sensor with wrinkled paryl
 
 
  
-Animal tests:  To verify our strain sensor’s functionality, we first conducted an acute test on a rat. We shortened our sensor’s length down to 3 cm and 1 cm, then attached the sensor to the rat’s leg muscle. The original goal was to use the cuff electrode from NEST 4 to stimulate the sciatic nerve and actuate the leg, so the strain sensor could capture the leg motion. But in practice, the stimulation was not successful, so we only manually swung the leg to mimic the leg motion.
+## Animal tests
+We designed two shorter versions of strain sensors (1 cm and 3 cm) to fit the small muscles used in the rat study. During the experiment, we sutured the 1 cm strain sensor on the rat’s thigh muscle. Specifically, the sensor was placed across the vastus lateralis and abdominal muscle to sense larger tensile strain. The original goal was to use the cuff electrode from NEST 4 to stimulate the sciatic nerve and actuate the leg, so the strain sensor could capture the leg motion. But in practice, the stimulation was not successful, so we only manually swung the leg to mimic the leg motion. The extension of the vastus lateralis stretched the strain sensor and produced about 3~5% capacitance increase. There were some random spikes due to loose connectors on the PCB sensing module, which will be improved for future studies. The experiment proved our strain sensors can measure leg motions on a rat model with distinguishable signals.
+
 ![Strain8](https://github.com/CARSSCenter/Admin/assets/124087207/883744f6-5264-4cd5-9336-19d1527f96de)
 ![Strain9](https://github.com/CARSSCenter/Admin/assets/124087207/183c3791-d7b5-471e-bdf3-32b840eed9d1)
+![StrainInVivo](https://github.com/CARSSCenter/Admin/assets/124087207/1e43f64d-c368-40a2-87da-bc34cfda1e8d)
+![StrainGraphInVivo](https://github.com/CARSSCenter/Admin/assets/124087207/31062b19-a7c8-4ddb-85a4-614a4a8a8c2f)
 
  
 ### Key Outcomes
