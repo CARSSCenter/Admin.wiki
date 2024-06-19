@@ -2,6 +2,7 @@ This page lists the software needed to develop the CARSS device.
 
 ### [IPG Mechanical Design](https://github.com/CARSSCenter/OpenNerve/tree/main/IPG%20and%20Charger) and [Leads](https://github.com/CARSSCenter/OpenNerve/tree/main/Standard%20Leads) Mechanical Parts
 * [SolidWorks](https://www.solidworks.com/) was the program used to create the 3D models and associated 2D drawings for the mechanical parts of the IPG and Leads.
+* [Fusion 360](https://www.autodesk.com/products/fusion-360/personal) has been used to to design certain testing components, including the surgical placement tool for the Parylene nerve cuff.
 
 ### [IPG PCBA](https://github.com/CARSSCenter/OpenNerve/tree/main/IPG%20and%20Charger/IPG%20PCBA)
 * These files were generated using Altium Designer (https://www.altium.com/), a closed-source PCB design software. 
