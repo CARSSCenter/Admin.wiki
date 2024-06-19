@@ -2,7 +2,7 @@
 
 
 # [IPG PCBA Overview](https://github.com/CARSSCenter/OpenNerve/tree/main/IPG%20and%20Charger/IPG%20PCBA)
-This details the Printed Circuit Board contained inside the Implantable Pulse Generator (IPG). This PCB was designed for CARSS by [Medipace Inc.](https://www.medipaceinc.com/). Editable source files, generated using Altium, can be found in the [Source Files](https://github.com/CARSSCenter/OpenNerve/tree/main/IPG%20and%20Charger/IPG%20PCBA/Source%20Files%20(Altium)(Altium)) folder.
+This details the Printed Circuit Board contained inside the Implantable Pulse Generator (IPG). This PCB was designed for CARSS by [Medipace Inc.](https://www.medipaceinc.com/). Editable source files, generated using Altium, can be found in the [Source Files](https://github.com/CARSSCenter/OpenNerve/tree/main/IPG%20and%20Charger/IPG%20PCBA/Source%20Files%20(Altium)) folder.
 
 # Schematic Design
 IPG PCBA is designed to regulate power and voltage and to perform communications, stimulation, and bio-sensing. Individual sections of the PCB are explained below.
