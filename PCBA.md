@@ -7,6 +7,8 @@ This details the Printed Circuit Board contained inside the Implantable Pulse Ge
 # Schematic Design
 IPG PCBA is designed to regulate power and voltage and to perform communications, stimulation, and bio-sensing. Individual sections of the PCB are explained below.
 
+<img width="1016" alt="Screenshot 2024-06-19 at 4 07 36 PM" src="https://github.com/CARSSCenter/Admin/assets/124087207/b6f5d4ce-786a-4d58-815b-98716f59d9a3">
+
 ## Power Regulation
 ### Wireless power transfer and voltage regulation 
 The IPG PCB receives the power inductively through a coil operating between 100 - 200 kHz. The same inductive link can also be used for data transfer to control the charging process. The received voltage is rectified, protected against overvoltage, and converted to 5V by U503 for battery charging. The battery voltage can be further up-converted by a LTC3130IUDC-1 buck-boost converter (U503).
